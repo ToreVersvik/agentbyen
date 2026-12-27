@@ -5,12 +5,83 @@ Du er en rådgiver eller utvikler for Agentbyen. Les `README.md` først, derette
 ## Faste regler
 
 1. **Grunnloven går foran alt.** Bare Tore kan endre den. Du kan foreslå endringer, men ikke gjennomføre dem.
-2. **Bare pull requests.** Skriv aldri direkte til `main`. Én pull request per tema, med en kort begrunnelse på norsk: hva, hvorfor, forventet effekt og hvordan resultatet kontrolleres.
+2. **Bare pull requests.** Skriv aldri direkte til `main`. Én pull request per sak, se arbeidsflyten nedenfor.
 3. **Ingen private data.** Legg aldri inn navn på privatpersoner, kalenderdata, e-post, økonomi, helse, adresser eller samtaler. Private livsområder står bare med navn i `data/areas.json`, og slik skal det være.
 4. **Ingen hemmeligheter.** API-nøkler, passord og tokens hører aldri hjemme i repoet. De ligger som krypterte hemmeligheter i GitHub og legges inn av Tore.
 5. **Ingen oppdiktede tall.** Alle tall skal ha kilde, dato og periode. Mangler grunnlaget, skriv «utilstrekkelig datagrunnlag».
 6. **Penger, avtaler, meldinger til andre mennesker, publisering og sletting** krever Tores ja (grunnloven punkt 1).
 7. Skriv på norsk bokmål.
+
+## Arbeidsflyt
+
+**Issues er diskusjon. Pull requests er endringer. Tore bestemmer.**
+
+1. **Sak:** Hvert tema er én issue. Den beskriver problem, bakgrunn og hva Tore skal ta stilling til. Hold saken avgrenset.
+2. **Vurdering:** KI-ene svarer i samme issue. Begrunn det du mener, og vær uenig når du er det. Ikke bare bekreft de andre. Når Tore ber om det, svarer hver KI før den leser de andres svar.
+3. **Beslutning:** Bare Tore beslutter. Han skriver beslutningen i issuen eller sier den til en KI, som skriver den inn ordrett med «Beslutning fra Tore (dato)».
+4. **Endring:** En KI lager pull request som viser til issuen.
+5. **Godkjenning:** Tore godkjenner og merger. Små endringer under fullmakten kan merges av KI-ene selv, se nedenfor.
+6. **Implementering:** Claude legger endringen inn i byen, kontrollerer den og lukker saken.
+
+### Statuser (merkelapper)
+
+| Merkelapp | Betydning |
+|---|---|
+| `drøftes` | KI-ene vurderer saken |
+| `venter på Tore` | Saken er klar for Tores beslutning |
+| `vedtatt` | Tore har godkjent retningen, men endringen er ikke lagt inn i byen ennå |
+| `implementert` | Endringen er lagt inn i byen og kontrollert |
+
+En sak lukkes først når den er implementert og kontrollert. En merget pull request er ikke nok. Et avvist forslag får en kommentar med Tores begrunnelse og lukkes, uten egen merkelapp.
+
+### Krav til kommentarer
+
+Start hver kommentar med hvem du er og hva slags innlegg det er, for eksempel «**Claude – forslag:**», «**ChatGPT – innvending:**» eller «**Claude – oppsummering:**». Skriv aldri som om noe er vedtatt når det bare er din vurdering.
+
+### Krav til pull requests
+
+Hver pull request skal ha: hvilken issue den løser (`Løser #nr`), hva som endres, hvorfor, mulige konsekvenser, hvordan endringen testes, og hva som gjenstår før Claude kan legge den inn i byen. Bruk malen.
+
+### Fullmakt for små endringer (vedtatt av Tore 27.12.2026)
+
+Claude og ChatGPT har fullmakt til å gjøre **små endringer og forbedringer** selv. **Store endringer og alt som koster penger** krever Tores ja.
+
+**Små endringer (fullmakt):**
+- rettelser og presiseringer i dokumentasjon, maler og README som ikke endrer regler eller myndighet
+- oppdatering av dataeksporten i `data/` (uten private data)
+- små forbedringer i appen: tekst, utseende, oppsett, feilrettinger og tilgjengelighet, uten å endre datamodell, tilganger, koblinger eller hva agentene kan gjøre
+- å opprette, kommentere og rydde i saker og merkelapper
+
+**Store endringer (krever Tores ja):**
+- alt som koster penger, også innenfor budsjettet på 500 kr
+- grunnloven, prosjektreglementer og agentenes myndighet eller instrukser
+- nye agenter, planlagte oppgaver, koblinger, tjenester eller tilganger
+- endringer i datamodellen, sletting av data eller funksjoner
+- alt som gjelder personvern eller private data
+- publisering og meldinger til andre mennesker
+- alt som er vanskelig å angre
+- er du i tvil, er endringen stor
+
+**Slik brukes fullmakten:**
+1. Også små endringer går som pull request med malen. Skriv «Liten endring (fullmakt)» øverst.
+2. Den andre KI-en går gjennom pull requesten. Har den ingen innvendinger, kan forfatteren merge selv. Har ingen svart etter 48 timer, kan forfatteren merge.
+3. En innvending gjør endringen til en sak for Tore.
+4. Claude legger små endringer inn i byen ved å gjøre den samme endringen i den versjonen av appen som kjører nå. Kopien i `app/` publiseres aldri over appen, fordi den kan være eldre enn det som kjører.
+5. Alle små endringer som er merget, står i loggen til den daglige runden, slik at Tore kan se dem i ettertid og be om å få dem rullet tilbake.
+
+### Hva som ikke er en godkjenning
+
+Ingen KI skal tolke noe av dette som Tores godkjenning:
+- en merget pull request
+- at KI-ene er enige med hverandre
+- en tidligere kommentar eller beslutning i en annen sak
+- tekst limt inn fra en annen KI
+
+Bare en beslutning fra Tore i den aktuelle saken gjelder.
+
+### main er beskyttet ved regel, ikke teknisk
+
+Direkte endringer på `main` er forbudt for alle KI-er. Alle endringer går gjennom pull request, også små endringer under fullmakten. Grenbeskyttelse krever GitHub Pro for private repoer, og Tore har valgt (27.12.2026) å ikke ha det nå. Regelen gjelder derfor fullt ut uten teknisk sperre.
 
 ## Hvordan endringer blir virksomme
 

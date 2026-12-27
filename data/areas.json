@@ -1,0 +1,102 @@
+{
+  "a2ph9kzht": {
+    "ansvarlig": "Tore",
+    "bygg": [
+      "mxub36hvaoabl",
+      "bsportsd1",
+      "btalenta1"
+    ],
+    "datakilder": [
+      "Google Drive",
+      "GitHub"
+    ],
+    "dataklasse": "intern",
+    "fullmakt": "etter grunnloven",
+    "kortnavn": "Hobby",
+    "maaltall": [],
+    "mal": "Hobbyprosjekter, apper og innhold Tore lager på fritiden.",
+    "navn": "Hobby og kreative prosjekter",
+    "neste_evaluering": "",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prioritet": "normal",
+    "schema_version": 1,
+    "status": "pause"
+  },
+  "a5acr7bnf": {
+    "ansvarlig": "Emma",
+    "bygg": [
+      "bd50ks47p",
+      "mxub2d4brrwyj"
+    ],
+    "datakilder": [
+      "Search Console",
+      "GoatCounter",
+      "GitHub",
+      "KmPris drift",
+      "Awin"
+    ],
+    "dataklasse": "intern",
+    "fullmakt": "etter grunnloven",
+    "maaltall": [
+      "Klikk fra Google per 28 dager (Search Console)",
+      "Klikk til butikk per 28 dager",
+      "Affiliate-inntekt"
+    ],
+    "mal": "Nettsider og apper Tore eier skal gi verdi, og KmPris skal bli en lønnsom affiliate-side.",
+    "navn": "Nettsider",
+    "neste_evaluering": "2027-01-18",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prioritet": "høy",
+    "schema_version": 1,
+    "status": "aktiv"
+  },
+  "acpttfoj0": {
+    "ansvarlig": "Emma",
+    "bygg": [
+      "mxuaz4calos44"
+    ],
+    "datakilder": [
+      "WebSearch"
+    ],
+    "dataklasse": "intern",
+    "fullmakt": "etter grunnloven",
+    "maaltall": [],
+    "mal": "Billige tester av nye ideer. Fryst til 18.01.2027 etter KmPris-planen.",
+    "navn": "Utforskning",
+    "neste_evaluering": "2027-01-18",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prioritet": "normal",
+    "schema_version": 1,
+    "status": "pause"
+  },
+  "amlhunxzp": {
+    "dataklasse": "privat",
+    "kortnavn": "Hverdag",
+    "merknad": "Privat område. Innholdet ligger bare i appen.",
+    "navn": "Hverdag og kommunikasjon"
+  },
+  "aodbvzyvl": {
+    "dataklasse": "privat",
+    "kortnavn": null,
+    "merknad": "Privat område. Innholdet ligger bare i appen.",
+    "navn": "Jobb"
+  },
+  "as2gb0qvm": {
+    "dataklasse": "privat",
+    "kortnavn": null,
+    "merknad": "Privat område. Innholdet ligger bare i appen.",
+    "navn": "Økonomi"
+  },
+  "asunvln6j": {
+    "dataklasse": "privat",
+    "kortnavn": "Hus og hytte",
+    "merknad": "Privat område. Innholdet ligger bare i appen.",
+    "navn": "Hus og hytte"
+  },
+  "atrening0": {
+    "dataklasse": "privat",
+    "kortnavn": null,
+    "merknad": "Privat område. Innholdet ligger bare i appen.",
+    "navn": "Trening"
+  }
+}

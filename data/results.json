@@ -1,0 +1,189 @@
+{
+  "current": {
+    "besokende": 35,
+    "inntekt": 0,
+    "kilde": "Google Search Console, oversikt 19.12.2026: 2 klikk (opp 100 %) og 327 visninger (opp 189 %), siste 28 dager til 19.12. Mest klikkede sider: Min skopark og Adios Pro 5 vs Cloudboom Strike 2. Besøkende: GoatCounter (kmpris.goatcounter.com), 35 siste 28 dager, avlest og oppgitt av Tore 20.12.2026. GoatCounter teller besøk fra alle kilder, ikke bare Google.",
+    "klikk": 2,
+    "konverteringer": "",
+    "kostnad": 0,
+    "oppdatert": "20.12.2026",
+    "periode": "siste 28 dager (til 19.12)",
+    "visninger": 327
+  },
+  "plan": {
+    "navn": "Plan til 18. januar 2027",
+    "oppdatert": "2026-12-25T20:55:00.000Z",
+    "punkter": [
+      {
+        "dato": "2026-12-21",
+        "frist": "2026-12-27",
+        "hvem": "Utvikleren",
+        "kilde": "kmpris-drift:log/20261220-utvikler-forside-uten-js, kmpris-drift:chat/c202612212130-tore-pr9",
+        "kontroll": "Oppslag i GitHub-API 25.12.2026 (Claude): PR #9 er merget (merged=true) 21.12.2026 kl. 21:31 UTC med kontoen ToreVersvik.",
+        "merknad": "PR #9 ble laget av utvikleren 20.12 (forsiden 451 ord uten JS mot 8 før, og ny side /rangering/). Tore ga ja til PR-en 21.12.",
+        "nr": 1,
+        "status": "verifisert",
+        "tiltak": "Sjekke om pull request for forsiden uten JavaScript finnes, ellers lage den"
+      },
+      {
+        "dato": "2026-12-22",
+        "frist": "før merge",
+        "hvem": "Utvikleren tester, Tore ser over",
+        "kilde": "kmpris-drift:log/20261220-utvikler-forside-uten-js, kmpris-drift:log/20261221-utvikler-pr9-live",
+        "kontroll": "Automatisk: utvikleren kjørte verktoy/sjekk.py med sjekkene uten JavaScript, og Pages-bygget gikk gjennom (kmpris-drift:log/20261221-utvikler-pr9-live). Publisert side: Tore bekreftet 25.12.2026 at forsiden vises på mobil (skjermbilde kl. 21:31) og at lista på kmpris.no/rangering/ er der. Ikke kontrollert på den publiserte siden: visning med JavaScript slått av.",
+        "merknad": "Akseptansetesten er gjort av utvikleren og bekreftet av Tore på den publiserte siden 25.12. Forbehold som står igjen: meny og bunntekst bruker hash-lenker, og Velg sko, Butikker, Om og Personvern krever fortsatt JS.",
+        "nr": 2,
+        "status": "verifisert",
+        "tiltak": "Akseptansetest før merge: tekst synlig uten JS, interne lenker og mobil virker, Google kan indeksere, ingenting ødelagt"
+      },
+      {
+        "dato": "2026-12-22",
+        "frist": "innen 7 dager etter at PR er klar",
+        "hvem": "Tore",
+        "kilde": "kmpris-drift:log/20261221-utvikler-pr9-live, kmpris-drift:chat/c202612212130-tore-pr9",
+        "kontroll": "Tore åpnet den publiserte forsiden kmpris.no på mobil 25.12.2026 kl. 21:31 og delte skjermbilde i chat med Claude. Forsiden vises med overskriften «Hva koster skoen per kilometer?», ingressen om 151 løpesko fra 17 merker, søkefeltet og lenken «se hele rangeringen». GitHub-API bekrefter merged=true 21.12 kl. 21:31 UTC.",
+        "merknad": "Tore ga ja i chatten 21.12, og PR #9 ble merget samme kveld i utviklerens kjøring (kontoen ToreVersvik, som agentene også bruker). Den publiserte forsiden er bekreftet av Tore 25.12.",
+        "nr": 3,
+        "status": "verifisert",
+        "tiltak": "Merge forsiden"
+      },
+      {
+        "dato": "2026-12-20",
+        "frist": "2026-12-27",
+        "hvem": "Forbedringsrådet (nå Emma)",
+        "kilde": "outputs/on8j91u38",
+        "merknad": "Liste levert 20.12: adidas NO, Outnorth NO, 365Rider og Craft (de to siste usikre for Norge).",
+        "nr": 4,
+        "status": "levert",
+        "tiltak": "Prioritert liste med 3–5 Awin-butikker som passer KmPris, godtar små nettsteder og matcher sider med visninger, med 1–2 setninger begrunnelse per butikk"
+      },
+      {
+        "dato": "2026-12-20",
+        "frist": "2027-01-03",
+        "hvem": "Tore",
+        "kilde": "affiliate/aadidasno, affiliate/aoutnorth1, affiliate/a365rider",
+        "kontroll": "Affiliate-registeret 20.12: aadidasno og a365rider har status «søkt», og aoutnorth1 har «under behandling», alle med kilde «Tore i samtale med Claude».",
+        "merknad": "Tore søkte selv 20.12 hos adidas NO og 365Rider i Awin og bekreftet at søknaden hos Outnorth står som pending (søknadsdatoen er ukjent, sendt 12.12 eller senere). Craft fant han ikke.",
+        "nr": 5,
+        "status": "verifisert",
+        "tiltak": "Søke hos butikkene fra listen og si fra til Emma"
+      },
+      {
+        "dato": "2026-12-22",
+        "frist": "etter godkjenning",
+        "hvem": "Utvikleren",
+        "kilde": "affiliate/aadidasno, affiliate/aoutnorth1, affiliate/a365rider, affiliate/aadtrkanal",
+        "merknad": "Ingen program er «godkjent» i affiliate-registeret per 25.12. Starter når Tore har bekreftet en godkjenning.",
+        "nr": 6,
+        "status": "åpen",
+        "tiltak": "Når en butikk er godkjent: synlige, fungerende affiliate-lenker på sidene med visninger (PR til Tore)"
+      },
+      {
+        "dato": "2026-12-21",
+        "frist": "2027-01-10",
+        "hvem": "Utvikleren",
+        "kilde": "kmpris-drift:log/20261220-utvikler-titler",
+        "merknad": "Logg-saken dekker bare første runde (PR #8, live 20.12): ny tittel på Min skopark og 67 sammenligninger. Gjenstår: de 5–10 sidene med flest visninger. Det krever Search Console-data fra Tore, som følges i tasks/tm9jaq4rh og tasks/ti2dmqc57.",
+        "nr": 7,
+        "status": "i arbeid",
+        "tiltak": "Bedre titler og beskrivelser på de 5–10 sidene med flest visninger"
+      },
+      {
+        "dato": "2026-12-20",
+        "frist": "2027-01-15",
+        "hvem": "Utvikleren",
+        "kilde": "kmpris-drift:log/20261220-utvikler-maling-klikk",
+        "merknad": "Forslaget (hendelser i GoatCounter) er levert 20.12. Logg-saken står som «venter» fordi beslutningen ligger hos Tore. Etter kmpris_reglement punkt 6 er forslaget levert, og beslutningen følges i tasks/t52rt1dbk.",
+        "nr": 8,
+        "status": "levert",
+        "tiltak": "Forslag til måling av klikk ut til butikkene (bare forslag, ikke innført uten Tores ja)"
+      },
+      {
+        "dato": "2026-12-20",
+        "frist": "fra 2026-12-20",
+        "hvem": "Byen",
+        "kilde": "log/lplan2012, agents/mxub2nlmsfd88",
+        "kontroll": "Agents/mxub2nlmsfd88 (Labsjefen) har status «Pause», og ingen nye ideer eller tester er registrert etter 20.12 (sjekket 25.12.2026).",
+        "merknad": "Vedtatt av Tore 20.12. Ingen nye ideer eller tester er startet. Videreført i kmpris_reglement punkt 2.",
+        "nr": 9,
+        "status": "verifisert",
+        "tiltak": "Laboratoriet fryst; testsidene står uten ny kapasitet"
+      },
+      {
+        "dato": "2026-12-20",
+        "frist": "2027-01-03 og 2027-01-17",
+        "hvem": "Tore",
+        "kilde": "tasks/ti2dmqc57",
+        "merknad": "Første rapport er 03.01.2027.",
+        "nr": 10,
+        "status": "venter på Tore",
+        "tiltak": "Rapportere Search Console og GoatCounter (Facebook og X hver for seg) til Emma"
+      }
+    ],
+    "statusmodell": "grunnloven 2.1 (seks statuser). Migrert 25.12.2026: «ferdig» ble levert eller verifisert etter belegg, «ikke startet» ble åpen, og hvert punkt fikk kilde.",
+    "vedtatt": "2026-12-20",
+    "vedtattAv": "Tore"
+  },
+  "targets": {
+    "kolonner": [
+      "Nå (19.12)",
+      "18.01.2027",
+      "19.03.2027",
+      "Des. 2027"
+    ],
+    "notat": "Dette er mål, ikke prognoser. Med illustrative forutsetninger (60 kr provisjon per salg, 15 % klikker til butikk, 2 % kjøper) gir hver besøkende om lag 18 øre. 1 000 kr/mnd krever da rundt 5 500 besøkende i måneden.",
+    "rader": [
+      [
+        "Visninger i Google / 28 d",
+        "327",
+        "700–1 000",
+        "2 000–3 000",
+        "10 000+"
+      ],
+      [
+        "Klikk fra Google / 28 d",
+        "2",
+        "8–15",
+        "40–60",
+        "200+"
+      ],
+      [
+        "CTR",
+        "0,6 %",
+        "1–2 %",
+        "1,5–2,5 %",
+        "2 %+"
+      ],
+      [
+        "Klikk til butikk / 28 d",
+        "0",
+        "5–10",
+        "30–50",
+        "100–200"
+      ],
+      [
+        "Affiliate-inntekt",
+        "0 kr",
+        "første inntekt er en bonus",
+        "første bekreftede salg, 100–300 kr til sammen",
+        "1 000 kr/mnd"
+      ]
+    ],
+    "tittel": "Måltavle for kmpris.no"
+  },
+  "test": {
+    "kriterier": [
+      "✓ Måling: Google Search Console er aktiv (19.12).",
+      "✓ De første besøkende fra Google er målt: 2 klikk og 327 visninger siste 28 dager.",
+      "HOVEDKRAV: affiliate-lenker er live hos minst én godkjent butikk, på sko som faktisk er tilgjengelige der og har riktig pris. Lenkene er testet, og klikk vises i Awin.",
+      "Teknisk revisjon er gjort: hvor mange av de 404 sidene som er indeksert, om det finnes duplikater og tynne sider, og om canonical og nettkart virker.",
+      "5–10 klikk til butikk og 700–1 000 visninger per 28 dager. Dette er mål, ikke krav.",
+      "18.01: Mangler godkjent butikk, prioriteres godkjenning eller en annen forhandler. Er det ingen klikk til butikk, undersøkes lenker og kjøpsknapper. Vokser ikke visningene, undersøkes indeksering og rangering. Forretningsmodellen byttes ikke før den er testet med lenker som virker."
+    ],
+    "navn": "30-dagers test: KmPris som inntektskilde",
+    "slutt": "18.01.2027",
+    "start": "19.12.2026",
+    "status": "pågår",
+    "vurdering": ""
+  }
+}

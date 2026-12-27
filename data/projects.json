@@ -1,0 +1,42 @@
+{
+  "jhy3zjb0p": {
+    "agenter": [
+      "kmp-arbeider",
+      "kmp-utvikler",
+      "kmp-markedsforer",
+      "kmp-okonomi"
+    ],
+    "budsjett": "Innenfor byens felles ramme på 500 kr/mnd (grunnloven punkt 2)",
+    "bygg": "bd50ks47p",
+    "drift": "KmPris drift (artifact ab3ccd3f-740f-4a3d-be1e-0384baca4a35)",
+    "forrige": {
+      "budsjett": "0 kr (ingen utgifter uten Tores ja)",
+      "regler": "settings/city.reglement_forrige (tidligere delegeringsreglement), der Emmas ukekjøring erstatter Forbedringsrådet og nattlig kontroll."
+    },
+    "mal": "kmpris.no som lønnsom affiliate-nettside, 1 000 kr/mnd på sikt.",
+    "maltavle": "results/targets",
+    "navn": "KmPris",
+    "neste_evaluering": "2027-01-18",
+    "neste_steg": "Få en butikk godkjent og flere lesere",
+    "omrade": "a5acr7bnf",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "plan": "results/plan (til 18.01.2027)",
+    "registre": [
+      "affiliate",
+      "experiments",
+      "results/current",
+      "results/test"
+    ],
+    "regler": "settings/city.kmpris_reglement (versjon 2.0, fra 25.12.2026), underordnet grunnloven.",
+    "schema_version": 1,
+    "status": "aktiv"
+  },
+  "jrifl0001": {
+    "kilde": "tidligere samtaler med Claude",
+    "navn": "Rifle og jaktutstyr",
+    "omrade": "a2ph9kzht",
+    "opprettet": "2026-12-25T16:55:00.000Z",
+    "schema_version": 1,
+    "status": "registrert"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "t25gs7e7h": {
+    "anslatt_tid": "1 min",
+    "forrige": {
+      "status": "venter på Tore"
+    },
+    "frist": "2026-12-31",
+    "hva": "Slette testregnearket «Agentbyen test - lesetilgang» i Google Drive når testen er ferdig.",
+    "hvem": "Tore",
+    "kilde": "log/ltest2512s",
+    "kontroll": "Regnearket ble lagt i papirkurven i Google Drive av Claude 26.12.2026, på forespørsel fra Tore i chat. Lesetesten var bestått (log/ltest2512s).",
+    "omrade": "a5acr7bnf",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prosjekt": "jhy3zjb0p",
+    "referanse": "log/ltest2512s",
+    "schema_version": 1,
+    "status": "verifisert",
+    "tittel": "Slett testregnearket i Google Drive"
+  },
+  "t52rt1dbk": {
+    "anslatt_tid": "5 min",
+    "forrige": {
+      "status": "åpen"
+    },
+    "frist": "2027-01-15",
+    "hva": "Si ja eller nei til forslaget om måling av klikk ut til butikkene med GoatCounter-hendelser, inkludert én setning på personvernsiden.",
+    "hvem": "Tore",
+    "kilde": "kmpris-drift:log/20261220-utvikler-maling-klikk",
+    "omrade": "a5acr7bnf",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prosjekt": "jhy3zjb0p",
+    "referanse": "planpunkt 8, KmPris drift logg 20261220-utvikler-maling-klikk",
+    "schema_version": 1,
+    "status": "venter på Tore",
+    "tittel": "Ja eller nei: måle klikk ut til butikkene"
+  },
+  "ti2dmqc57": {
+    "anslatt_tid": "10 min",
+    "forrige": {
+      "status": "åpen"
+    },
+    "frist": "2027-01-03",
+    "hva": "Rapportere tall fra Search Console og GoatCounter (Facebook og X hver for seg) til Emma.",
+    "hvem": "Tore",
+    "kilde": "results/plan",
+    "omrade": "a5acr7bnf",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prosjekt": "jhy3zjb0p",
+    "referanse": "planpunkt 10 (også 17.01)",
+    "schema_version": 1,
+    "status": "venter på Tore",
+    "tittel": "Rapporter tall fra Search Console og GoatCounter"
+  },
+  "tm9jaq4rh": {
+    "anslatt_tid": "10–15 min",
+    "forrige": {
+      "status": "åpen"
+    },
+    "frist": "2027-01-10",
+    "hva": "Koble Search Console til et Google-regneark med tillegget Search Analytics for Sheets (ukentlig automatisk oppdatering, 28 dager, søk og side). Gi Emma lenken. Vent til testen av regnearklesing (log/ltest2512s) viser OK.",
+    "hvem": "Tore",
+    "kilde": "proposals/pg0y6fjd3, log/ltest2512s",
+    "omrade": "a5acr7bnf",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prosjekt": "jhy3zjb0p",
+    "referanse": "proposals/pg0y6fjd3, planpunkt 7",
+    "schema_version": 1,
+    "status": "venter på Tore",
+    "tittel": "Koble Search Console til et Google-regneark"
+  },
+  "tr7fbubuj": {
+    "anslatt_tid": "én melding",
+    "frist": "2026-12-28",
+    "hva": "Send i neste ukentlige melding til KmPris drift: (1) pause for nye sammenligninger og guider i 4–6 uker uten dokumentert søkebehov, forbedre i stedet sidene med flest visninger, og (2) utvid sjekk.py med kvalitetstester (lenker, pris/levetid/kr per km på hver skoside, canonical og metadata, forsiden uten JavaScript, duplikater).",
+    "hvem": "Emma",
+    "kilde": "proposals/pi3f0058e, proposals/piznfbyv1",
+    "omrade": "a5acr7bnf",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prosjekt": "jhy3zjb0p",
+    "referanse": "proposals/pi3f0058e og proposals/piznfbyv1",
+    "schema_version": 1,
+    "status": "åpen"
+  },
+  "tr9el78yj": {
+    "anslatt_tid": "5 min",
+    "forrige": {
+      "status": "åpen"
+    },
+    "frist": "2027-01-04",
+    "hva": "Sjekke status for søknadene i Awin-panelet (adidas NO, Outnorth, 365Rider) og si fra til Emma.",
+    "hvem": "Tore",
+    "kilde": "affiliate/aadidasno, affiliate/aoutnorth1, affiliate/a365rider",
+    "omrade": "a5acr7bnf",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prosjekt": "jhy3zjb0p",
+    "referanse": "affiliate-registeret, neste_oppfolging 04.–05.01",
+    "schema_version": 1,
+    "status": "venter på Tore",
+    "tittel": "Sjekk svar på butikksøknadene i Awin"
+  },
+  "tron72g2k": {
+    "anslatt_tid": "10 min/uke",
+    "forrige": {
+      "status": "åpen"
+    },
+    "frist": "",
+    "hva": "Valgfritt fast oppdrag: ukentlig skologg på ca. 10 min (sko, omtrent km, slitasje, ett bilde). Si ja eller nei.",
+    "hvem": "Tore",
+    "kilde": "proposals/po3f61qp1",
+    "omrade": "a5acr7bnf",
+    "opprettet": "2026-12-25T13:45:00.000Z",
+    "prosjekt": "jhy3zjb0p",
+    "referanse": "proposals/po3f61qp1",
+    "schema_version": 1,
+    "status": "venter på Tore",
+    "tittel": "Ja eller nei: skologg på 10 minutter i uka"
+  }
+}

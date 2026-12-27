@@ -1,0 +1,8 @@
+{
+  "about": "Agentbyen er Tores plattform for livsområdene og prosjektene hans (Agentbyen 2.0, vedtatt 25.12.2026). Den skal spare Tore for tid, og den måles på effekt, ikke aktivitet. Områdene står i areas, prosjektene i projects og oppgavene i tasks. Forsiden er en oversikt over hele livet til Tore, ikke bare det kommersielle (vedtatt 26.12.2026). Aktive områder er Nettsider, Hverdag og kommunikasjon og Hus og hytte. KmPris (kmpris.no som affiliate-nettside) er det eneste prosjektet agentene arbeider med nå, med planen til 18.01.2027. Emma er eneste koordinator og kjører ukentlig mandag morgen (vises som Ukesrunden). På forsiden snakker Tore direkte med Claude. Andre områder står i pause til Tore aktiverer dem.\n\nRessurser: kmpris.no, KmPris drift, Awin-kontoen, kontoer på Facebook og X, og agentene i Claude-abonnementet (0 kr ekstra). Byen har en fast ramme på 500 kr per måned, uavhengig av inntekter (grunnloven punkt 2). Byen trenger ikke tjene penger før den kan bruke penger.",
+  "kjoring": "Agentene kjører som planlagte oppgaver i Tores Claude-abonnement (0 kr ekstra, innenfor bruksgrensene). Bare Claude-modeller kan kjøres slik.",
+  "budsjett_mnd": 500,
+  "grunnlov_vedtatt": "2026-12-25",
+  "kmpris_reglement_versjon": "2.0",
+  "autonomy": true
+}

@@ -1,0 +1,76 @@
+{
+  "a365rider": {
+    "historikk": [
+      {
+        "dato": "2026-12-20",
+        "fra": null,
+        "kilde": "Tore i samtale med Claude",
+        "til": "søkt"
+      }
+    ],
+    "kommentar": "Tore søkte 20.12. Fra butikklisten i outputs/on8j91u38. Usikkert om programmet tar imot norske nettsteder og leverer til Norge. Craft fant Tore ikke i Awin, så Craft er ikke søkt.",
+    "neste_oppfolging": "2027-01-04",
+    "nettverk": "Awin",
+    "oppdatert": "2026-12-20",
+    "program": "365Rider",
+    "sokt": "2026-12-20",
+    "status": "søkt"
+  },
+  "aadidasno": {
+    "historikk": [
+      {
+        "dato": "2026-12-20",
+        "fra": null,
+        "kilde": "Tore i samtale med Claude",
+        "til": "søkt"
+      }
+    ],
+    "kommentar": "Tore søkte 20.12 og meldte at søknaden står som pending i Awin (Awin-ID 77032). Provisjon for Norge er ikke kjent før godkjenning. Fra butikklisten i outputs/on8j91u38.",
+    "neste_oppfolging": "2027-01-04",
+    "nettverk": "Awin",
+    "oppdatert": "2026-12-20",
+    "program": "adidas NO",
+    "sokt": "2026-12-20",
+    "status": "søkt"
+  },
+  "aadtrkanal": {
+    "historikk": [
+      {
+        "dato": "2026-12-20",
+        "fra": null,
+        "kilde": "Tore i samtale med Claude",
+        "til": "søkt"
+      }
+    ],
+    "kommentar": "Ny søknad 20.12. Tore søkte også for over en måned siden og oppga da ca. 10 besøkende per måned; kanalen fantes ikke lenger i kontoen 20.12. Kanalen må godkjennes før det kan søkes på butikkenes programmer.",
+    "neste_oppfolging": "2027-01-04",
+    "nettverk": "Adtraction",
+    "oppdatert": "2026-12-20",
+    "program": "Adtraction-kanal kmpris.no",
+    "sokt": "2026-12-20",
+    "status": "søkt"
+  },
+  "aoutnorth1": {
+    "historikk": [
+      {
+        "dato": "2026-12-20",
+        "fra": null,
+        "kilde": "Overført fra KmPris drift-status 19.12",
+        "til": "under behandling"
+      },
+      {
+        "dato": "2026-12-20",
+        "fra": "under behandling",
+        "kilde": "Tore i samtale med Claude: bekreftet pending i Awin",
+        "til": "under behandling"
+      }
+    ],
+    "kommentar": "Tore bekreftet 20.12 at søknaden står som pending i Awin. Søknadsdato er fortsatt ukjent; Awin-kontoen ble godkjent 12.12, så søknaden er sendt 12.12 eller senere. Tidligere: overført fra KmPris drift 19.12.",
+    "neste_oppfolging": "2027-01-05",
+    "nettverk": "Awin",
+    "oppdatert": "2026-12-20",
+    "program": "Outnorth",
+    "sokt": "",
+    "status": "under behandling"
+  }
+}

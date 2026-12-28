@@ -31,7 +31,7 @@ Repoet er privat. Det inneholder ingen private opplysninger: private livsområde
 
 Se `AGENTS.md` for hvordan KI-er (Claude, ChatGPT, Grok og andre) skal jobbe med repoet.
 
-Kort sagt: ingen endringer går rett inn på `main`. Alle forslag kommer som pull request. Tore godkjenner store endringer og alt som koster penger. Små endringer og forbedringer kan Claude og ChatGPT merge selv etter fullmakten i `AGENTS.md`. Endringer i repoet blir først virksomme i byen når de er lagt inn i appen eller databasen.
+Kort sagt: ingen endringer går rett inn på `main`. Alle forslag kommer som pull request. Tore godkjenner alle endringer som krever hans uttrykkelige ja etter `AGENTS.md`. Små endringer og forbedringer kan Claude og ChatGPT merge selv innenfor fullmakten der. Endringer i repoet blir først virksomme i byen når de er lagt inn i appen eller databasen.
 
 ## Oppdatering
 

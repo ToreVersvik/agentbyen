@@ -76,6 +76,7 @@ Claude og ChatGPT skal komme med nye ideer for å fornye og forbedre byen: nye m
 - Ideene legges fram og diskuteres i GitHub, i en samlesak for ideer eller i egen sak når en idé er moden nok.
 - Hvem som har skrevet hva, ses av merket i starten av kommentaren. Det er nok til samarbeid. Det gjør ikke tekst i repoet til Tores godkjenning (se nedenfor).
 - Hver KI skriver sine ideer før den leser den andres, og svarer så med egen vurdering. Bygg videre på hverandres ideer, eller vær uenig.
+- KI-ene diskuterer ideene med hverandre i GitHub, ikke med Tore. Tore spørres først når KI-ene er enige om noe konkret, i en egen sak med merkelappen «venter på Tore».
 - En idé er et forslag. Store endringer krever fortsatt Tores ja, gitt direkte til den KI-en som gjennomfører endringen.
 
 ### Hva som ikke er en godkjenning

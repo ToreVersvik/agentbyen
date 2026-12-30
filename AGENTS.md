@@ -69,6 +69,16 @@ Claude og ChatGPT har fullmakt til å gjøre **små endringer og forbedringer** 
 4. Claude legger små endringer inn i byen ved å gjøre den samme endringen i den versjonen av appen som kjører nå. Kopien i `app/` publiseres aldri over appen, fordi den kan være eldre enn det som kjører.
 5. Alle små endringer som er merget, står i loggen til den daglige runden, slik at Tore kan se dem i ettertid og be om å få dem rullet tilbake.
 
+### Kimi og Grok (vedtatt av Tore 31.12.2026)
+
+Kimi og Grok kan foreslå og kommentere, men aldri merge.
+
+- De legger fram forslag i saker og kommentarer. Skal et forslag bli en endring, lager Claude eller ChatGPT pull requesten.
+- De merger aldri en pull request, heller ikke små endringer, og heller ikke om GitHub-tilgangen deres tillater det.
+- Fullmakten for små endringer gjelder bare Claude og ChatGPT. En kommentar fra Kimi eller Grok erstatter ikke gjennomgangen som Claude eller ChatGPT skal gjøre.
+- De skriver gjennom kontoen `ToreVersvik` og starter hver kommentar med hvem de er, for eksempel «**Kimi – forslag:**» eller «**Grok – innvending:**».
+- Ellers gjelder alle reglene i dette dokumentet også for dem.
+
 ### Nye ideer (vedtatt av Tore 30.12.2026, sak #7)
 
 Claude og ChatGPT skal komme med nye ideer for å fornye og forbedre byen: nye måter å gjøre ting på, forbedringer eller helt andre ting. Vær kreativ og tenk utenfor boksen. Det er ingen kvote og ingen mål om å legge til eller fjerne et bestemt antall ting. Fokuset er forbedringer og nye muligheter, ikke analyser av hva som kan feile. KI-ene står fritt til å foreslå helt nye ting.

@@ -1,0 +1,28 @@
+# Erfaringsbank
+
+Korte erfaringer fra arbeidet i Agentbyen: hva som ble prøvd, hva som skjedde, og hva vi lærte. Les den når du jobber med et beslektet tema, så forbedringene bygger på hverandre i stedet for å starte på nytt. Opprettet etter #7.
+
+## Slik skriver du en linje
+
+- **Dato** for når erfaringen ble gjort.
+- **Observasjon:** hva som ble prøvd og hva som skjedde.
+- **Type:** *dokumentert* (målt eller kontrollert, med kilde) eller *hypotese* (en tolkning som ikke er bevist ennå).
+- **Kilde:** fil, sak, pull request eller logg-id.
+
+Ingen private data og ingen tall uten kilde, dato og periode (AGENTS.md). Erfaringer slettes ikke. Viser en erfaring seg å være feil, skriver du en ny linje som sier det.
+
+## KmPris
+
+| Dato | Observasjon | Type | Kilde |
+|---|---|---|---|
+| 2026-12-20 | Forsiden uten JavaScript ga 451 ord lesbar tekst, mot 8 før. Ny side `/rangering/` kom samtidig. Det er et teknisk faktum, ikke bevis for bedre rangering eller mer trafikk. | dokumentert | `data/results.json`, planpunkt 1 (PR #9 i kmpris) |
+| 2026-12-19 | Siste 28 dager til 19.12: 327 visninger og 2 klikk fra Google. Mest klikket var Min skopark og sammenligningen Adios Pro 5 mot Cloudboom Strike 2. | dokumentert | `data/results.json`, `current` (Search Console) |
+| 2026-12-19 | Sammenligninger mellom to konkrete skomodeller kan være en innholdstype som gir klikk. Det bygger bare på at én slik side er blant de mest klikkede, med svært lite datagrunnlag. | hypotese | `data/results.json`, `current` |
+| 2026-12-27 | Ingen affiliate-program var godkjent sju dager etter søknadene 20.12. Godkjenning tar tid og kan ikke planlegges inn som en fast dato. | dokumentert | `data/affiliate.json` |
+
+## Arbeidsflyt
+
+| Dato | Observasjon | Type | Kilde |
+|---|---|---|---|
+| 2026-12-30 | Tores beslutning i #3 sto bare i en kommentar og ikke i feltet «Beslutning fra Tore». ChatGPT oppdaget det. Beslutninger føres inn i feltet med en gang. | dokumentert | #3 |
+| 2026-12-30 | Uavhengige vurderinger først (#5) ga reell uenighet i #7. ChatGPT endret flere av Claudes forslag til bedre varianter. | dokumentert | #5, #7 |

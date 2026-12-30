@@ -18,6 +18,7 @@ Ingen private data og ingen tall uten kilde, dato og periode (AGENTS.md). Erfari
 | 2026-12-20 | Forsiden uten JavaScript ga 451 ord lesbar tekst, mot 8 før. Ny side `/rangering/` kom samtidig. Det er et teknisk faktum, ikke bevis for bedre rangering eller mer trafikk. | dokumentert | `data/results.json`, planpunkt 1 (PR #9 i kmpris) |
 | 2026-12-19 | Siste 28 dager til 19.12: 327 visninger og 2 klikk fra Google. Mest klikket var Min skopark og sammenligningen Adios Pro 5 mot Cloudboom Strike 2. | dokumentert | `data/results.json`, `current` (Search Console) |
 | 2026-12-19 | Sammenligninger mellom to konkrete skomodeller kan være en innholdstype som gir klikk. Det bygger bare på at én slik side er blant de mest klikkede, med svært lite datagrunnlag. | hypotese | `data/results.json`, `current` |
+| 2026-12-30 | Siste 28 dager til 30.12: 5 klikk og 337 visninger fra Google. Begge sidene med klikk er sammenligninger: Adios Pro 5 mot Cloudboom (2) og Hoka Rocket X 3 mot Saucony Endorphin Pro (1). Det styrker hypotesen over, men grunnlaget er fortsatt svært lite. | dokumentert | Search Console, skjermbilde fra Tore 30.12.2026 (`results/current` i byen) |
 | 2026-12-27 | Ingen affiliate-program var godkjent sju dager etter søknadene 20.12. Godkjenning tar tid og kan ikke planlegges inn som en fast dato. | dokumentert | `data/affiliate.json` |
 
 ## Arbeidsflyt

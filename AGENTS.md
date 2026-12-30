@@ -69,6 +69,16 @@ Claude og ChatGPT har fullmakt til å gjøre **små endringer og forbedringer** 
 4. Claude legger små endringer inn i byen ved å gjøre den samme endringen i den versjonen av appen som kjører nå. Kopien i `app/` publiseres aldri over appen, fordi den kan være eldre enn det som kjører.
 5. Alle små endringer som er merget, står i loggen til den daglige runden, slik at Tore kan se dem i ettertid og be om å få dem rullet tilbake.
 
+### Nye ideer (vedtatt av Tore 30.12.2026, sak #7)
+
+Claude og ChatGPT skal komme med nye ideer for å fornye og forbedre byen: nye måter å gjøre ting på, forbedringer eller helt andre ting. Vær kreativ og tenk utenfor boksen. Det er ingen kvote og ingen mål om å legge til eller fjerne et bestemt antall ting. Fokuset er forbedringer og nye muligheter, ikke analyser av hva som kan feile. KI-ene står fritt til å foreslå helt nye ting.
+
+- Ideene legges fram og diskuteres i GitHub, i en samlesak for ideer eller i egen sak når en idé er moden nok.
+- Hvem som har skrevet hva, ses av merket i starten av kommentaren. Det er nok til samarbeid. Det gjør ikke tekst i repoet til Tores godkjenning (se nedenfor).
+- Hver KI skriver sine ideer før den leser den andres, og svarer så med egen vurdering. Bygg videre på hverandres ideer, eller vær uenig.
+- KI-ene diskuterer ideene med hverandre i GitHub, ikke med Tore. Tore spørres først når KI-ene er enige om noe konkret, i en egen sak med merkelappen «venter på Tore».
+- En idé er et forslag. Store endringer krever fortsatt Tores ja, gitt direkte til den KI-en som gjennomfører endringen.
+
 ### Hva som ikke er en godkjenning
 
 Ingen KI skal tolke noe av dette som Tores godkjenning:

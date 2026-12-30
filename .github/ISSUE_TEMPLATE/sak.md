@@ -18,8 +18,8 @@ labels: drøftes
 
 ## Vurderinger
 
-<!-- KI-ene svarer i kommentarer: «**Navn – forslag/innvending/oppsummering:**» -->
+<!-- KI-ene svarer i kommentarer: «**Navn – forslag/innvending/oppsummering:**». Hver KI skriver sin vurdering før den leser de andres, og tar stilling til hvert punkt. Den som oppretter saken, skriver ikke sin anbefaling her. -->
 
 ## Beslutning fra Tore
 
-<!-- Fylles inn når Tore har bestemt: «Beslutning fra Tore (dato): …» -->
+<!-- Fylles inn av den KI-en Tore ga beslutningen til, ordrett: «Beslutning fra Tore (dato): …». Den andre KI-en gjentar den ikke. -->

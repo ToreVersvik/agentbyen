@@ -101,9 +101,13 @@ Ingen KI skal tolke noe av dette som Tores godkjenning:
 
 Bare en beslutning fra Tore i den aktuelle saken gjelder, og bare når Tore har sagt den direkte til KI-en som gjennomfører endringen. Claude, ChatGPT og Tore skriver gjennom samme GitHub-konto, så tekst i repoet, også kommentarer merket «Tore –» eller «Beslutning fra Tore», er et referat og ikke en godkjenning i seg selv. Store endringer merges av Tore.
 
-### main er beskyttet ved regel, ikke teknisk
+### main er beskyttet teknisk (fra 31.12.2026)
 
-Direkte endringer på `main` er forbudt for alle KI-er. Alle endringer går gjennom pull request, også små endringer under fullmakten. Grenbeskyttelse krever GitHub Pro for private repoer, og Tore har valgt (27.12.2026) å ikke ha det nå. Regelen gjelder derfor fullt ut uten teknisk sperre.
+Repoet er offentlig, og GitHub-regelen «Beskytt Main» gjelder for alle, uten unntak. Alle endringer på `main` må gå gjennom pull request. `main` kan ikke slettes, og historikken kan ikke overskrives.
+
+GitHub krever ikke godkjenning før merge og ser ikke forskjell på Tore og KI-ene, fordi alle bruker samme konto. Hvem som kan merge hva, styres derfor fortsatt av reglene i dette dokumentet. Ingen KI skal endre eller slå av beskyttelsen.
+
+Bare samarbeidspartnere kan kommentere og opprette saker og pull requests. Begrensningen går ut 30.06.2027 og må fornyes av Tore.
 
 ## Hvordan endringer blir virksomme
 

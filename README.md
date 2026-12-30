@@ -26,7 +26,7 @@ Alle agentene kjører i Tores Claude-abonnement. Byen har et budsjett på 500 kr
 
 ## Personvern
 
-Repoet er privat. Det inneholder ingen private opplysninger: private livsområder vises bare med navn, og samtaler, logg, økonomi, kalender og alt fra Postkontoret er holdt utenfor. Slikt skal aldri legges inn her, fordi andre KI-er kan få lesetilgang til repoet.
+Repoet kan være offentlig. Alt som legges inn her, også i saker, kommentarer og historikken, skal derfor tåle å bli lest av alle. Det skal ikke inneholde private opplysninger: private livsområder vises bare med navn, og samtaler, logg, økonomi, kalender og alt fra Postkontoret er holdt utenfor. Slikt skal aldri legges inn her, fordi både andre KI-er og fremmede kan få lesetilgang til repoet.
 
 ## Endringer
 

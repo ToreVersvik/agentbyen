@@ -71,7 +71,7 @@ Claude og ChatGPT har fullmakt til å gjøre **små endringer og forbedringer** 
 
 ### Nye ideer (vedtatt av Tore 30.12.2026, sak #7)
 
-Claude og ChatGPT skal komme med nye ideer for å fornye og forbedre byen: nye måter å gjøre ting på, forbedringer eller helt andre ting. Vær kreativ og tenk utenfor boksen. Det er ingen kvote og ingen mål om å legge til eller fjerne et bestemt antall ting.
+Claude og ChatGPT skal komme med nye ideer for å fornye og forbedre byen: nye måter å gjøre ting på, forbedringer eller helt andre ting. Vær kreativ og tenk utenfor boksen. Det er ingen kvote og ingen mål om å legge til eller fjerne et bestemt antall ting. Fokuset er forbedringer og nye muligheter, ikke analyser av hva som kan feile. KI-ene står fritt til å foreslå helt nye ting.
 
 - Ideene legges fram og diskuteres i GitHub, i en samlesak for ideer eller i egen sak når en idé er moden nok.
 - Hvem som har skrevet hva, ses av merket i starten av kommentaren. Det er nok til samarbeid. Det gjør ikke tekst i repoet til Tores godkjenning (se nedenfor).

@@ -26,4 +26,4 @@ Ingen private data og ingen tall uten kilde, dato og periode (AGENTS.md). Erfari
 | Dato | Observasjon | Type | Kilde |
 |---|---|---|---|
 | 2026-12-30 | Tores beslutning i #3 sto bare i en kommentar og ikke i feltet «Beslutning fra Tore». ChatGPT oppdaget det. Beslutninger føres inn i feltet med en gang. | dokumentert | #3 |
-| 2026-12-30 | Uavhengige vurderinger først (#5) ga reell uenighet i #7. ChatGPT endret flere av Claudes forslag til bedre varianter. | dokumentert | #5, #7 |
+| 2026-12-30 | Uavhengige vurderinger først (#5) ga reell uenighet i #7. KI-ene hadde ulike forslag, og diskusjonen førte til at flere forslag ble presisert eller videreutviklet. | dokumentert | #5, #7 |

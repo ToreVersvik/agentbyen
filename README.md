@@ -22,6 +22,7 @@ Alle agentene kjører i Tores Claude-abonnement. Byen har et budsjett på 500 kr
 - `regler/kmpris-reglement.md` – reglementet for KmPris
 - `instrukser/` – instruksen til hver agent, én fil per agent
 - `data/` – eksport av byens data: områder, prosjekter, oppgaver, resultater, affiliate-register, eksperimenter og idébank
+- `erfaringer.md` – erfaringsbank: hva som er prøvd, hva som skjedde, og hva vi lærte
 
 ## Personvern
 

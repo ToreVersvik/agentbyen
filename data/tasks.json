@@ -36,19 +36,21 @@
   },
   "ti2dmqc57": {
     "anslatt_tid": "10 min",
+    "ferdig_dato": "2026-12-30",
     "forrige": {
-      "status": "åpen"
+      "status": "venter på Tore"
     },
     "frist": "2027-01-03",
     "hva": "Rapportere tall fra Search Console og GoatCounter (Facebook og X hver for seg) til Emma.",
     "hvem": "Tore",
     "kilde": "results/plan",
+    "kontroll": "Tore sendte skjermbilder av Search Console (siste 28 dager) og GoatCounter (30.11–30.12, sider og kilder) til Claude 30.12.2026 kl. 19–20 norsk tid. Tallene er ført i results/current (log/lsc3012aa, log/lgc3012aa, log/lref3012aa). Neste rapport etter planpunkt 10 er 17.01.",
     "omrade": "a5acr7bnf",
     "opprettet": "2026-12-25T13:45:00.000Z",
     "prosjekt": "jhy3zjb0p",
     "referanse": "planpunkt 10 (også 17.01)",
     "schema_version": 1,
-    "status": "venter på Tore",
+    "status": "verifisert",
     "tittel": "Rapporter tall fra Search Console og GoatCounter"
   },
   "tm9jaq4rh": {
@@ -70,16 +72,21 @@
   },
   "tr7fbubuj": {
     "anslatt_tid": "én melding",
+    "forrige": {
+      "kilde": "proposals/pi3f0058e, proposals/piznfbyv1",
+      "status": "åpen"
+    },
     "frist": "2026-12-28",
     "hva": "Send i neste ukentlige melding til KmPris drift: (1) pause for nye sammenligninger og guider i 4–6 uker uten dokumentert søkebehov, forbedre i stedet sidene med flest visninger, og (2) utvid sjekk.py med kvalitetstester (lenker, pris/levetid/kr per km på hver skoside, canonical og metadata, forsiden uten JavaScript, duplikater).",
     "hvem": "Emma",
-    "kilde": "proposals/pi3f0058e, proposals/piznfbyv1",
+    "kilde": "kmpris-drift:chat/c202612280715-agentbyen-1, proposals/pi3f0058e, proposals/piznfbyv1",
+    "merknad": "Sendt til utvikleren i KmPris drift 28.12.2026.",
     "omrade": "a5acr7bnf",
     "opprettet": "2026-12-25T13:45:00.000Z",
     "prosjekt": "jhy3zjb0p",
     "referanse": "proposals/pi3f0058e og proposals/piznfbyv1",
     "schema_version": 1,
-    "status": "åpen"
+    "status": "i arbeid"
   },
   "tr9el78yj": {
     "anslatt_tid": "5 min",

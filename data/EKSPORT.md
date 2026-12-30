@@ -1,7 +1,8 @@
 # Eksport
 
-- Sist eksportert: 27.12.2026, fra appversjon `1798315112-604f`
+- Sist eksportert: 30.12.2026, fra appversjon `1798656318-e060`
 - Eksportert av: Claude, etter beskjed fra Tore
+- Oppdatert 30.12.2026: `app/index.html` (ny startside, #9), `data/results.json` (`current` og `targets`) og to oppgaver i `data/tasks.json`. Resten er uendret fra 27.12.2026.
 
 ## Med
 

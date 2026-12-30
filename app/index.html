@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agentbyen</title>
-<meta name="claude:search" content="En personlig forside for hele livet. Øverst ligger en gate der hvert hus er et livsområde, med lys i vinduene når noe skjer og et tall for det som venter. Under ligger et felt der man skriver hva som helst eller spør Claude, og lister over oppgaver, avtaler, prosjekter og snarveier. En egen visning viser drift og regler for agentene.">
+<meta name="claude:search" content="En personlig forside for hele livet. Øverst ligger en gate der hvert hus er et livsområde, med lys i vinduene når noe skjer og et tall for det som venter. Under ligger et felt der man skriver hva som helst eller spør Claude, og lister over oppgaver, avtaler, prosjekter og snarveier. Øverst står det viktigste akkurat nå, og lenger ned vises framgang mot målene og hva som har skjedd siden sist. Områder i pause er samlet bak én knapp. En egen visning viser drift og regler for agentene.">
 <script type="application/json" id="claude-artifacts-manifest">{"desktop":{"uses":[]}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -99,6 +99,13 @@ li>div{flex:1}li p{margin:0;overflow-wrap:anywhere}li small{color:var(--mute);fo
 #alle{columns:2;column-gap:48px}#alle section{break-inside:avoid;margin-bottom:30px}
 .adv{color:var(--mute);font-size:14px;margin:8px 0 0}
 @media(max-width:800px){.kol{grid-template-columns:minmax(0,1fr)}#alle{columns:1}#send{padding:0 16px}}
+.pk{align-self:end;margin:0 0 10px 6px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(20,16,50,.5);color:#fff;font-weight:600;white-space:nowrap;justify-self:start}.pk b{margin-left:6px}
+.na{background:var(--soft);border-left:6px solid var(--acc);border-radius:12px;padding:16px 20px;margin-bottom:28px}.na small{display:block;font-weight:700;color:var(--acc);font-size:14px}.na h2{font-size:28px;margin:4px 0 6px}.na p{margin:0;color:var(--mute)}
+.fr li{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:2px 16px}.fr li p{font-weight:600}.fr li p:first-child{font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}.st{flex:none;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--soft);white-space:nowrap}.st.v{background:var(--acc);color:var(--on)}
+details>summary{cursor:pointer;color:var(--acc);font-weight:600;min-height:44px;display:flex;align-items:center}details p.kil{color:var(--mute);font-size:14px;margin:0 0 8px}
+.prj{margin-top:6px}.prj>p{margin:0 0 2px;font-size:18px}
+@media(max-width:600px){.fr li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fr li p:first-child{grid-column:1/-1}}
 @media(max-width:700px){#gate{grid-auto-columns:136px;margin-inline:-16px;padding-inline:16px}.hus svg{height:112px}.top p{order:3;width:100%}.top h1{margin-right:auto}.nav button{padding:0 11px}#mik{min-width:48px}#f{gap:8px}#felt{font-size:16px;padding:0 12px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </template>
@@ -887,7 +894,7 @@ const HUS={amlhunxzp:["hverdag","Hverdag",/kjøp|handl|ring|post|melding|lege|ta
 const FALL="amlhunxzp";
 const omrader=()=>{const k=Object.keys(HUS),r=id=>{const i=k.indexOf(id);return i<0?99:i};return Object.entries(areas).filter(([,a])=>a.status!=="arkivert").sort((a,b)=>r(a[0])-r(b[0])||String(a[1].navn).localeCompare(b[1].navn,"nb"))};
 const onavn=id=>areas[id]?.kortnavn||HUS[id]?.[1]||areas[id]?.navn||"Uten område";
-let vis="hjem",valgt="",apen="",rediger="",sist=null,siste="",cal=[],calSt="venter",calOk=new Set(),prat=[],pratApen=false,pBusy=false,pStrom="",pFeil="",pCtl=null,lastet=false,ferdige=new Set();
+let visPause=false,vis="hjem",valgt="",apen="",rediger="",sist=null,siste="",cal=[],calSt="venter",calOk=new Set(),prat=[],pratApen=false,pBusy=false,pStrom="",pFeil="",pCtl=null,lastet=false,ferdige=new Set();
 const idag=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const gyldig=s=>/^\d{4}-\d\d-\d\d$/.test(String(s||""))&&!isNaN(new Date(s+"T12:00"));
@@ -895,7 +902,7 @@ const dt=s=>{const[a,b,c]=String(s).slice(0,10).split("-").map(Number);return ne
 const om=s=>Math.round((dt(s)-idag())/864e5);
 const nar=s=>{const n=om(s),k=dt(s).toLocaleDateString("nb-NO",{day:"numeric",month:"short"});return n<0?"Var "+k:n===0?"I dag":n===1?"I morgen":n<7?dt(s).toLocaleDateString("nb-NO",{weekday:"long"}).replace(/^./,c=>c.toUpperCase()):k};
 const lukket=t=>/^(verifisert|arkivert|ferdig|droppet)$/.test(String(t.status||""));
-const mine=a=>Object.entries(tasks).filter(([id,t])=>t.hvem==="Tore"&&(!a||t.omrade===a)&&(!lukket(t)||(ferdige.has(id)&&t.status!=="arkivert"))).sort((x,y)=>(lukket(x[1])?1:0)-(lukket(y[1])?1:0)||String(x[1].frist||"9").localeCompare(String(y[1].frist||"9"))||String(y[1].opprettet||"").localeCompare(String(x[1].opprettet||"")));
+const mine=a=>Object.entries(tasks).filter(([id,t])=>t.hvem==="Tore"&&(a?t.omrade===a:areas[t.omrade]?.status!=="pause")&&(!lukket(t)||(ferdige.has(id)&&t.status!=="arkivert"))).sort((x,y)=>(lukket(x[1])?1:0)-(lukket(y[1])?1:0)||String(x[1].frist||"9").localeCompare(String(y[1].frist||"9"))||String(y[1].opprettet||"").localeCompare(String(x[1].opprettet||"")));
 const saker=()=>Object.entries(proposals).filter(([,p])=>p.state==="venter");
 const antall=a=>mine(a).filter(([,t])=>!lukket(t)).length+(a===RAD?saker().length:0);
 const RAD="a5acr7bnf";
@@ -906,7 +913,7 @@ function kommer(a){
  for(const [,p] of pro())if(gyldig(p.dato)&&om(p.dato)>=0)l.push({o:p.omrade,d:p.dato,t:p.navn,k:""});
  for(const [id,x] of omrader())if(gyldig(x.neste_evaluering)&&om(x.neste_evaluering)>=0)l.push({o:id,d:x.neste_evaluering,t:onavn(id)+": gjennomgang",k:""});
  const u=trigInfo[TJ];if(u?.next_run_at&&u.enabled!==false){const d=new Date(u.next_run_at);l.push({o:RAD,d:iso(d),k:d.toLocaleTimeString("nb-NO",{hour:"2-digit",minute:"2-digit"}),t:"Ukesrunden går gjennom byen"})}
- return l.filter(x=>!a||x.o===a).sort((x,y)=>(x.d+(x.k||"")).localeCompare(y.d+(y.k||"")));
+ return l.filter(x=>a?x.o===a:areas[x.o]?.status!=="pause").sort((x,y)=>(x.d+(x.k||"")).localeCompare(y.d+(y.k||"")));
 }
 function linje(id){
  const e=kommer(id),i=e.find(x=>x.d===iso(idag()));if(i)return "I dag"+(i.k?" "+i.k:"")+": "+i.t;
@@ -921,7 +928,9 @@ const lyser=id=>antall(id)>0||pro(id).some(([,p])=>p.neste_steg||(gyldig(p.dato)
 const tittel=t=>String(t.tittel||t.hva||"Uten navn");
 function gate(){
  const g=h("gate"),x=g.scrollLeft,fo=H.activeElement?.dataset?.o;
- g.innerHTML=omrader().map(([id])=>{const n=antall(id);return `<button class="hus ${lyser(id)?"on":""}" data-o="${esc(id)}" aria-pressed="${valgt===id}"><svg viewBox="0 0 140 132" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${tegn[HUS[id]?.[0]]||plain}</svg><div class="skilt"><b>${esc(onavn(id))}${n?`<i>${n}</i>`:""}</b><span>${esc(linje(id))}</span></div></button>`}).join("");
+ const alle=omrader(),pa=alle.filter(([,a])=>a.status==="pause"),vp=visPause||pa.some(([id])=>id===valgt);
+ const hus=([id])=>{const n=antall(id);return `<button class="hus ${lyser(id)?"on":""}" data-o="${esc(id)}" aria-pressed="${valgt===id}"><svg viewBox="0 0 140 132" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${tegn[HUS[id]?.[0]]||plain}</svg><div class="skilt"><b>${esc(onavn(id))}${n?`<i>${n}</i>`:""}</b><span>${esc(linje(id))}</span></div></button>`};
+ g.innerHTML=alle.filter(([,a])=>a.status!=="pause").map(hus).join("")+(pa.length?(vp?pa.map(hus).join(""):"")+`<button class="pk" id="pk" aria-expanded="${vp}">${vp?"Skjul pause":"På pause"}<b>${pa.length}</b></button>`:"");
  g.scrollLeft=x;if(fo)g.querySelector(`[data-o="${CSS.escape(fo)}"]`)?.focus({preventScroll:true});
 }
 const omrValg=(id,s)=>`<select id="${id}" aria-label="Område">${omrader().map(([a])=>`<option value="${esc(a)}" ${a===s?"selected":""}>${esc(onavn(a))}</option>`).join("")}</select>`;
@@ -946,6 +955,30 @@ function gmH(){
  const b=gmSt==="ok"?(gmL.length?`<ul>${gmL.map(li).join("")}</ul>`:'<div class="rolig"><b>Ingen viktig post</b></div>'):gmSt==="nei"?'<p class="adv">Gmail er ikke koblet til. <button class="lk" id="gm">Koble til</button></p>':'<p class="adv">Henter post …</p>';
  return `<section class="del"><h3>Post <small>${gmSt==="ok"&&gmL.length?gmL.length:""}</small></h3>${b}</section>`;
 }
+const STS=["verifisert","levert","i arbeid","åpen","venter på Tore"];
+function naH(){
+ const s=saker(),t=mine().filter(([,x])=>!lukket(x));
+ if(s.length)return `<div class="na"><small>Det viktigste nå</small><h2>${esc(s[0][1].tittel)}</h2><p>Venter på ditt ja eller nei, se under.</p></div>`;
+ if(t.length){const x=t[0][1];return `<div class="na"><small>Det viktigste nå</small><h2>${esc(tittel(x))}</h2><p>${esc([onavn(x.omrade),gyldig(x.frist)?"Frist "+nar(x.frist).toLowerCase():"",x.anslatt_tid].filter(Boolean).join(" · "))}</p></div>`}
+ return `<div class="na"><small>Status</small><h2>Alt er i orden</h2><p>Ingenting trenger deg nå.</p></div>`;
+}
+function frH(){
+ const P=pro().filter(([,p])=>p.status==="aktiv"&&areas[p.omrade]?.status!=="pause");if(!P.length)return "";
+ const tv=results?.targets,c=results?.current,pl=results?.plan;
+ return `<section class="del"><h3>Framgang</h3>${P.map(([,p])=>{
+  const rad=p.maltavle==="results/targets"&&Array.isArray(tv?.rader)?tv.rader:[],kol=Array.isArray(tv?.kolonner)?tv.kolonner:[];
+  const pk=String(p.plan||"").startsWith("results/plan")&&Array.isArray(pl?.punkter)?pl.punkter:[],n={};pk.forEach(x=>n[x.status]=(n[x.status]||0)+1);
+  const stl=x=>`<span class="st ${x.status==="verifisert"?"v":""}">${esc(x.status||"uklar")}</span>`;
+  return `<div class="prj"><p><b>${esc(p.navn)}</b></p>${rad.length?`<ul class="fr">${rad.map(r=>`<li><p>${esc(r[0])}</p><p><small>${esc(kol[0]||"Nå")}</small>${esc(r[1])}</p><p><small>Mål ${esc(kol[1]||"")}</small>${esc(r[2])}</p></li>`).join("")}</ul>${c?.kilde?`<details><summary>Kilde for tallene</summary><p class="kil">${esc(c.kilde)}${c.periode?" Periode: "+esc(c.periode)+".":""}${c.oppdatert?" Oppdatert "+esc(c.oppdatert)+".":""}</p></details>`:""}`:'<p class="adv">Ingen måltall registrert.</p>'}
+  ${pk.length?`<p style="margin:14px 0 0">${esc(pl.navn||"Plan")}</p><div class="chips">${STS.filter(s=>n[s]).map(s=>`<span class="st ${s==="verifisert"?"v":""}">${n[s]} ${esc(s)}</span>`).join("")}</div><details><summary>Vis planpunktene</summary><ul>${pk.map(x=>`<li>${stl(x)}<div><p>${esc(x.tiltak||"")}</p><small>${x.status==="verifisert"?"Kontroll: "+esc(x.kontroll||"ikke oppgitt"):x.status==="levert"?"Levert, ikke kontrollert ennå.":esc(x.hvem?"Hvem: "+x.hvem:"")}</small></div></li>`).join("")}</ul></details>`:""}</div>`}).join("")}</section>`;
+}
+function endH(){
+ const g=Date.now()-14*864e5,l=[],pause=o=>areas[o]?.status==="pause";
+ for(const [id,o] of Object.entries(outputs))if(Date.parse(o.at)>g)l.push({at:o.at,t:o.title||"Leveranse",f:o.agent||"",k:"Leveranse"});
+ for(const [,x] of Object.entries(logs))if(Date.parse(x.at)>g&&x.type!=="kontroll"&&!pause(x.omrade)&&!/^Ny oppgave fra Tore/.test(x.text||""))l.push({at:x.at,t:(t=>t.length>180?t.slice(0,177).trimEnd()+" …":t)(String(x.text||"").split("\n")[0]),f:x.aktor||"",k:"Logg"});
+ l.sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+ return `<section class="del"><h3>Siden sist <small>siste 14 dager</small></h3>${l.length?`<ul>${l.slice(0,6).map(x=>`<li><span class="dag">${esc(nar(iso(new Date(x.at))))}</span><div><p>${esc(x.t)}</p><small>${esc([x.k,x.f].filter(Boolean).join(" · "))}</small></div></li>`).join("")}</ul>`:'<div class="rolig"><b>Ingen nye leveranser de siste 14 dagene</b></div>'}</section>`;
+}
 function hoved(){
  const M=h("m");if(!lastet)return;
  if(vis==="alle"){const p=pro();M.innerHTML=`<div id="omr"><h2>Prosjekter</h2><p>${p.length} prosjekter, ${p.filter(([,x])=>x.neste_steg).length} med et neste steg</p></div><form class="ny" id="nyp"><input id="nypn" required maxlength="80" aria-label="Navn på nytt prosjekt" placeholder="Nytt prosjekt">${omrValg("nypo",FALL)}<button class="kn">Legg til</button></form><div id="alle">${omrader().map(([a])=>{const l=pro(a);return l.length?`<section><h3>${esc(onavn(a))}</h3><ul>${l.map(proLi).join("")}</ul></section>`:""}).join("")}</div>`;return}
@@ -953,9 +986,9 @@ function hoved(){
  const kal=calSt==="ok"?"":calSt==="venter"?'<p class="adv">Henter kalenderen …</p>':calSt==="nei"?'<p class="adv">Kalenderen er ikke koblet til. <button class="lk" id="kal">Koble til</button></p>':'<p class="adv">Kalenderen vises når du åpner byen i Claude.</p>';
  const li=x=>`<li><span class="dag">${esc(x.k&&om(x.d)===0?x.k:nar(x.d))}</span><div><p>${esc(x.t)}</p>${[om(x.d)?x.k:"",valgt?"":onavn(x.o)].filter(Boolean).length?`<small>${esc([om(x.d)?x.k:"",valgt?"":onavn(x.o)].filter(Boolean).join(" · "))}</small>`:""}</div></li>`;
  const docs=valgt?inArea(valgt).flatMap(([,b])=>Array.isArray(b.lenker)?b.lenker:[]).filter(d=>okUrl(d.url)):[];
- M.innerHTML=(valgt?`<div id="omr"><h2>${esc(onavn(valgt))}</h2><p>${esc(linje(valgt))}</p><button class="lk" id="alt">Vis hele livet</button></div>`:"")+
+ M.innerHTML=(valgt?`<div id="omr"><h2>${esc(onavn(valgt))}</h2><p>${esc(linje(valgt))}</p><button class="lk" id="alt">Vis hele livet</button></div>`:naH())+
  `<div class="kol"><section><h3>Trenger deg <small>${n+s.length||""}</small></h3>${t.length||s.length?`<ul>${s.map(sakLi).join("")}${t.map(oppgLi).join("")}</ul>`:'<div class="rolig"><b>Ingenting trenger deg her</b>Skriv i feltet over hvis du vil legge til noe.</div>'}</section>
- <section><h3>I dag og framover</h3>${i.length?`<ul>${i.map(li).join("")}</ul>`:calSt==="ok"?'<div class="rolig"><b>Ingenting planlagt i dag</b></div>':""}${kal}${f.length?`<ul>${f.map(li).join("")}</ul>`:""}</section></div>`+
+ <section><h3>I dag og framover</h3>${i.length?`<ul>${i.map(li).join("")}</ul>`:calSt==="ok"?'<div class="rolig"><b>Ingenting planlagt i dag</b></div>':""}${kal}${f.length?`<ul>${f.map(li).join("")}</ul>`:""}</section></div>`+(!valgt?frH()+endH():"")+
  (!valgt||valgt==="amlhunxzp"?gmH():"")+
  (P.length?`<section class="del"><h3>${valgt?"Prosjekter":"Prosjekter i gang"}</h3><ul>${P.map(proLi).join("")}</ul></section>`:"")+
  (L.length?`<section class="del rett"><h3>Rett til</h3><div>${L.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join("")}</div></section>`:"")+
@@ -1082,7 +1115,7 @@ h("svar").onchange=e=>{if(e.target.id==="flytt"&&tasks[siste]){if(sist)sist.flyt
 h("svar").onclick=async e=>{const b=e.target.id;if(b==="angre"||b==="spor"){const id=siste,s=sist?.tekst;siste="";melding("");await lagreOppg(id,{status:"arkivert",merknad:b==="spor"?"Ble et spørsmål til Claude":"Tore angret"});if(b==="spor"&&s)spor(s)}};
 h("prat").onclick=e=>{const c=e.target.dataset?.c;if(c==="stopp")pCtl?.abort();if(c==="lukk"){pratApen=false;visPrat()}if(c==="ny"){prat=[];pFeil="";pratApen=false;lagrePrat();visPrat()}if(c==="les")say([...prat].reverse().find(t=>t.role==="assistant")?.content);if(c==="stille")try{tts.stop()}catch(x){}};
 H.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{valgt="";visning(b.dataset.v)});
-h("gate").onclick=e=>{const b=e.target.closest(".hus");if(!b)return;const id=b.dataset.o;valgt=valgt===id?"":id;if(vis!=="hjem")visning("hjem");rediger="";apen="";gate();hoved();h("gate").querySelector(`[data-o="${CSS.escape(id)}"]`)?.focus({preventScroll:true})};
+h("gate").onclick=e=>{if(e.target.closest("#pk")){visPause=!visPause;if(!visPause&&areas[valgt]?.status==="pause"){valgt="";hoved()}gate();h("pk")?.focus({preventScroll:true});return}const b=e.target.closest(".hus");if(!b)return;const id=b.dataset.o;valgt=valgt===id?"":id;if(vis!=="hjem")visning("hjem");rediger="";apen="";gate();hoved();h("gate").querySelector(`[data-o="${CSS.escape(id)}"]`)?.focus({preventScroll:true})};
 h("m").onclick=e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
  if(b.id==="alt"){valgt="";gate();hoved()}
  if(d.bfjern&&byen[d.bfjern]){const i=d.bfjern;byen={...byen,[i]:{...byen[i],fjernet:now()}};hoved();skrivTil("byen/"+i,{fjernet:now()}).catch(()=>{byen={...byen,[i]:{...byen[i],fjernet:""}};hoved()})}

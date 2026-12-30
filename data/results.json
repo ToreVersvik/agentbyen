@@ -1,14 +1,22 @@
 {
   "current": {
-    "besokende": 35,
+    "besokende": 82,
+    "forrige": {
+      "kilde": "Google Search Console, oversikt 19.12.2026: 2 klikk (opp 100 %) og 327 visninger (opp 189 %), siste 28 dager til 19.12. Mest klikkede sider: Min skopark og Adios Pro 5 vs Cloudboom Strike 2. Besøkende: GoatCounter (kmpris.goatcounter.com), 35 siste 28 dager, avlest og oppgitt av Tore 20.12.2026. GoatCounter teller besøk fra alle kilder, ikke bare Google.",
+      "klikk": 2,
+      "oppdatert": "20.12.2026",
+      "periode": "siste 28 dager (til 19.12)",
+      "visninger": 327
+    },
     "inntekt": 0,
-    "kilde": "Google Search Console, oversikt 19.12.2026: 2 klikk (opp 100 %) og 327 visninger (opp 189 %), siste 28 dager til 19.12. Mest klikkede sider: Min skopark og Adios Pro 5 vs Cloudboom Strike 2. Besøkende: GoatCounter (kmpris.goatcounter.com), 35 siste 28 dager, avlest og oppgitt av Tore 20.12.2026. GoatCounter teller besøk fra alle kilder, ikke bare Google.",
-    "klikk": 2,
+    "kilde": "Google Search Console, statistikk «De siste 28 dagene», skjermbilde fra Tore i samtale med Claude 30.12.2026: 5 klikk (opp 400 %) og 337 visninger (opp 28 %). Mest klikkede sider: Adidas Adizero Adios Pro 5 vs On Cloudboom (2 klikk, tidligere 0) og Hoka Rocket X 3 vs Saucony Endorphin Pro (1 klikk, tidligere 0). Besøkende: GoatCounter, 82 besøk 30.11–30.12.2026 (siste måned, 31 dager, ikke 28), skjermbilde fra Tore 30.12.2026. Mest besøkt: forsiden 34 (+36 %), /guide/lopesko-nybegynner 5, /#skoene 5, /guide/levetid-lopesko 3. GoatCounter teller besøk fra alle kilder, ikke bare Google.",
+    "kilder_besok": "GoatCounter, 30.11–30.12.2026, skjermbilde fra Tore 30.12.2026: ukjent kilde 44, Facebook 11 (10 + 1), Google 8, bing.com 2, ui.awin.com 2. X (Twitter) står ikke blant kildene, altså 0 synlige besøk derfra.",
+    "klikk": 5,
     "konverteringer": "",
     "kostnad": 0,
-    "oppdatert": "20.12.2026",
-    "periode": "siste 28 dager (til 19.12)",
-    "visninger": 327
+    "oppdatert": "30.12.2026",
+    "periode": "siste 28 dager (til 30.12)",
+    "visninger": 337
   },
   "plan": {
     "navn": "Plan til 18. januar 2027",
@@ -125,8 +133,53 @@
     "vedtattAv": "Tore"
   },
   "targets": {
+    "forrige": {
+      "kolonner": [
+        "Nå (19.12)",
+        "18.01.2027",
+        "19.03.2027",
+        "Des. 2027"
+      ],
+      "rader": [
+        [
+          "Visninger i Google / 28 d",
+          "327",
+          "700–1 000",
+          "2 000–3 000",
+          "10 000+"
+        ],
+        [
+          "Klikk fra Google / 28 d",
+          "2",
+          "8–15",
+          "40–60",
+          "200+"
+        ],
+        [
+          "CTR",
+          "0,6 %",
+          "1–2 %",
+          "1,5–2,5 %",
+          "2 %+"
+        ],
+        [
+          "Klikk til butikk / 28 d",
+          "0",
+          "5–10",
+          "30–50",
+          "100–200"
+        ],
+        [
+          "Affiliate-inntekt",
+          "0 kr",
+          "første inntekt er en bonus",
+          "første bekreftede salg, 100–300 kr til sammen",
+          "1 000 kr/mnd"
+        ]
+      ]
+    },
     "kolonner": [
-      "Nå (19.12)",
+      "Nå (30.12)",
       "18.01.2027",
       "19.03.2027",
       "Des. 2027"
@@ -135,28 +188,28 @@
     "rader": [
       [
         "Visninger i Google / 28 d",
-        "327",
+        "337",
         "700–1 000",
         "2 000–3 000",
         "10 000+"
       ],
       [
         "Klikk fra Google / 28 d",
-        "2",
+        "5",
         "8–15",
         "40–60",
         "200+"
       ],
       [
         "CTR",
-        "0,6 %",
+        "1,5 % (beregnet: 5 / 337)",
         "1–2 %",
         "1,5–2,5 %",
         "2 %+"
       ],
       [
         "Klikk til butikk / 28 d",
-        "0",
+        "0 (ingen kjøpslenker er live)",
         "5–10",
         "30–50",
         "100–200"

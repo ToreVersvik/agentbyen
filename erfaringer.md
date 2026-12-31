@@ -27,3 +27,9 @@ Ingen private data og ingen tall uten kilde, dato og periode (AGENTS.md). Erfari
 |---|---|---|---|
 | 2026-12-30 | Tores beslutning i #3 sto bare i en kommentar og ikke i feltet «Beslutning fra Tore». ChatGPT oppdaget det. Beslutninger føres inn i feltet med en gang. | dokumentert | #3 |
 | 2026-12-30 | Uavhengige vurderinger først (#5) ga reell uenighet i #7. KI-ene hadde ulike forslag, og diskusjonen førte til at flere forslag ble presisert eller videreutviklet. | dokumentert | #5, #7 |
+
+## Nye inntekter
+
+| Dato | Observasjon | Type | Kilde |
+|---|---|---|---|
+| 2026-12-31 | Løpsplakaten ble droppet etter Tores vurdering. Han begrunnet det med administrasjonen rundt det og manglende vilje til å kjøpe. Spør derfor tidlig hvor mye arbeid en idé krever etter salget, og om det finnes tegn på at noen vil betale, før noe lages. | hypotese | #16, «Beslutning fra Tore» |

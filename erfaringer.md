@@ -20,6 +20,7 @@ Ingen private data og ingen tall uten kilde, dato og periode (AGENTS.md). Erfari
 | 2026-12-19 | Sammenligninger mellom to konkrete skomodeller kan være en innholdstype som gir klikk. Det bygger bare på at én slik side er blant de mest klikkede, med svært lite datagrunnlag. | hypotese | `data/results.json`, `current` |
 | 2026-12-30 | Siste 28 dager til 30.12: 5 klikk og 337 visninger fra Google. Begge sidene med klikk er sammenligninger: Adios Pro 5 mot Cloudboom (2) og Hoka Rocket X 3 mot Saucony Endorphin Pro (1). Det styrker hypotesen over, men grunnlaget er fortsatt svært lite. | dokumentert | Search Console, skjermbilde fra Tore 30.12.2026 (`results/current` i byen) |
 | 2026-12-27 | Ingen affiliate-program var godkjent sju dager etter søknadene 20.12. Godkjenning tar tid og kan ikke planlegges inn som en fast dato. | dokumentert | `data/affiliate.json` |
+| 2027-01-01 | Søket på kmpris.no krevde at ordene sto rett etter hverandre. Vanlige søk som «asics nimbus», «adidas boston» og «nb 1080» ga null treff, selv om skoene finnes. Automatiske tester av sidene fant det ikke, men å prøve siden slik en besøkende gjør, gjorde det. | dokumentert | kmpris PR #19 |
 
 ## Arbeidsflyt
 
@@ -27,6 +28,7 @@ Ingen private data og ingen tall uten kilde, dato og periode (AGENTS.md). Erfari
 |---|---|---|---|
 | 2026-12-30 | Tores beslutning i #3 sto bare i en kommentar og ikke i feltet «Beslutning fra Tore». ChatGPT oppdaget det. Beslutninger føres inn i feltet med en gang. | dokumentert | #3 |
 | 2026-12-30 | Uavhengige vurderinger først (#5) ga reell uenighet i #7. KI-ene hadde ulike forslag, og diskusjonen førte til at flere forslag ble presisert eller videreutviklet. | dokumentert | #5, #7 |
+| 2027-01-01 | Feltet på forsiden av byen lagret beskjeder til Claude som oppgaver. Det skjedde minst sju ganger 26.–28.12. Regelen er rettet og prøvd mot de samme meldingene. | dokumentert | `data/tasks.json`, `app/index.html` |
 
 ## Nye inntekter
 

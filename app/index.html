@@ -50,7 +50,7 @@ button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
 .hus{display:flex;flex-direction:column;color:#fff;scroll-snap-align:start}
 .hus svg{display:block;width:100%;height:142px;transition:transform .18s}
 .hus:hover svg{transform:translateY(-3px)}
-.skilt{background:#fff;color:#211d3d;height:84px;overflow:hidden;padding:9px 10px 8px;border-top:5px solid #e9e6f3;font-size:14px;line-height:1.3}
+.skilt{background:#fff;color:#211d3d;min-height:84px;flex:1;padding:9px 10px 8px;border-top:5px solid #e9e6f3;font-size:14px;line-height:1.3}
 .skilt b{display:flex;gap:6px;align-items:center;font:600 16px/1.15 "Familjen Grotesk",sans-serif;margin-bottom:3px}
 .skilt i{font-style:normal;background:#c2264f;color:#fff;border-radius:999px;min-width:22px;padding:2px 6px;text-align:center;font:700 13px/1.3 Figtree,sans-serif}
 .skilt span{color:#625d7e;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -100,7 +100,7 @@ li>div{flex:1}li p{margin:0;overflow-wrap:anywhere}li small{color:var(--mute);fo
 .adv{color:var(--mute);font-size:14px;margin:8px 0 0}
 @media(max-width:800px){.kol{grid-template-columns:minmax(0,1fr)}#alle{columns:1}#send{padding:0 16px}}
 .pk{align-self:end;margin:0 0 10px 6px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(20,16,50,.5);color:#fff;font-weight:600;white-space:nowrap;justify-self:start}.pk b{margin-left:6px}
-.na{background:var(--soft);border-left:6px solid var(--acc);border-radius:12px;padding:16px 20px;margin-bottom:28px}.na small{display:block;font-weight:700;color:var(--acc);font-size:14px}.na h2{font-size:28px;margin:4px 0 6px}.na p{margin:0;color:var(--mute)}
+.na{background:var(--soft);border-left:6px solid var(--acc);border-radius:12px;padding:16px 20px;margin-bottom:28px}.na small{display:block;font-weight:700;color:var(--acc);font-size:14px}.na h2{font-size:28px;margin:4px 0 6px}.na p{margin:0;color:var(--mute)}.na .gj{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px}.na .gj button{min-height:44px}
 .fr li{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:2px 16px}.fr li p{font-weight:600}.fr li p:first-child{font-weight:400}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}.st{flex:none;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--soft);white-space:nowrap}.st.v{background:var(--acc);color:var(--on)}
 details>summary{cursor:pointer;color:var(--acc);font-weight:600;min-height:44px;display:flex;align-items:center}details p.kil{color:var(--mute);font-size:14px;margin:0 0 8px}
@@ -762,7 +762,7 @@ async function decide(id,ok){
  const n={...p,state:ok?"godkjent":"avvist",decided:now()};proposals[id]=n;if(db)await db.doc("proposals/"+id).set(n);
  await addLog((ok?"Godkjent: ":"Avvist: ")+p.tittel);render();
 }
-async function addLog(text){const id=uid();const l={at:now(),text};logs[id]=l;if(db)try{await db.doc("log/"+id).set(l)}catch(e){}}
+async function addLog(text){const id=uid();const l={at:now(),aktor:/^Emma /.test(text)?"Emma":/^Claude /.test(text)?"Claude i byen":"Tore",text};logs[id]=l;if(db)try{await db.doc("log/"+id).set(l)}catch(e){}}
 
 const voice="airy";
 let busyAt=0;
@@ -959,7 +959,7 @@ const STS=["verifisert","levert","i arbeid","åpen","venter på Tore"];
 function naH(){
  const s=saker(),t=mine().filter(([,x])=>!lukket(x));
  if(s.length)return `<div class="na"><small>Det viktigste nå</small><h2>${esc(s[0][1].tittel)}</h2><p>Venter på ditt ja eller nei, se under.</p></div>`;
- if(t.length){const x=t[0][1];return `<div class="na"><small>Det viktigste nå</small><h2>${esc(tittel(x))}</h2><p>${esc([onavn(x.omrade),gyldig(x.frist)?"Frist "+nar(x.frist).toLowerCase():"",x.anslatt_tid].filter(Boolean).join(" · "))}</p></div>`}
+ if(t.length){const x=t[0][1];return `<div class="na"><small>Det viktigste nå</small><h2>${esc(tittel(x))}</h2><p>${esc([onavn(x.omrade),gyldig(x.frist)?"Frist "+nar(x.frist).toLowerCase():"",x.anslatt_tid].filter(Boolean).join(" · "))}</p><div class="gj"><button class="kn" data-ok="${esc(t[0][0])}">Gjort</button>${gyldig(x.frist)&&om(x.frist)<=0?`<button class="lk" data-utsett="${esc(t[0][0])}">Utsett en uke</button>`:""}</div></div>`}
  return `<div class="na"><small>Status</small><h2>Alt er i orden</h2><p>Ingenting trenger deg nå.</p></div>`;
 }
 function frH(){
@@ -1122,13 +1122,14 @@ h("m").onclick=e=>{const b=e.target.closest("button");if(!b)return;const d=b.dat
  if(b.id==="gm"){gmSt="venter";try{gmStopp&&gmStopp()}catch(x){}gmStopp=null;try{mcp?.invalidate?.("Gmail")}catch(x){}epost();hoved()}
  if(b.id==="kal"){calSt="venter";calNokkel="";try{mcp?.invalidate?.("Google Calendar")}catch(x){}kalender(true);hoved()}
  if(d.ok)ferdig(d.ok,!lukket(tasks[d.ok]));
+ if(d.utsett){const n=new Date();n.setDate(n.getDate()+7);lagreOppg(d.utsett,{frist:iso(n)},"Tore utsatte tasks/"+d.utsett+" til "+iso(n))}
  if(d.apen){apen=apen===d.apen?"":d.apen;hoved();h("m").querySelector(`[data-apen="${CSS.escape(d.apen)}"]`)?.focus()}
  if(d.arkiv){apen="";lagreOppg(d.arkiv,{status:"arkivert",merknad:"Fjernet fra listen av Tore "+iso(new Date())},"Tore arkiverte tasks/"+d.arkiv)}
  if(d.ja)decide(d.ja,true).then(oppdater);if(d.nei)decide(d.nei,false).then(oppdater);
  if(d.steg){rediger=d.steg;hoved();h("stegfelt")?.focus()}
  if(d.stegok){const p=projects[d.stegok];rediger=d.stegok;const g=[...(Array.isArray(p.gjort)?p.gjort:[]).map(x=>({...x})),{steg:p.neste_steg,dato:iso(new Date())}].slice(-30);lagrePro(d.stegok,{neste_steg:"",gjort:g},"Tore fullførte et steg i projects/"+d.stegok);hoved();h("stegfelt")?.focus()}
  if(d.parkiv){rediger="";lagrePro(d.parkiv,{status:"arkivert"},"Tore arkiverte projects/"+d.parkiv)}};
-h("m").onchange=e=>{if(!apen)return;const i=e.target.id;if(i==="mfrist")lagreOppg(apen,{frist:gyldig(e.target.value)?e.target.value:""});if(i==="momr")lagreOppg(apen,{omrade:e.target.value})};
+h("m").onchange=e=>{if(!apen)return;const i=e.target.id;if(i==="mfrist"){const n=gyldig(e.target.value)?e.target.value:"";lagreOppg(apen,{frist:n},"Tore endret fristen på tasks/"+apen+(n?" til "+n:": ingen frist"))}if(i==="momr")lagreOppg(apen,{omrade:e.target.value})};
 h("m").onsubmit=async e=>{e.preventDefault();
  if(e.target.id==="nyp"){const n=h("nypn").value.trim();if(!n)return;try{rediger=await nyttPro(n,h("nypo").value);H.activeElement?.blur();hoved();h("stegfelt")?.focus()}catch(x){melding("<span>Kunne ikke lagre prosjektet. Prøv igjen.</span>")}return}
  const id=e.target.dataset.p,v=h("stegfelt").value.trim();rediger="";H.activeElement?.blur();lagrePro(id,{neste_steg:v},v?"Tore satte neste steg på projects/"+id:"");hoved()};

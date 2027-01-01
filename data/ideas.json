@@ -18,7 +18,7 @@
   "inz3p51ix": {
     "kategori": "utenfor kmpris",
     "navn": "Lønn og honorar i idrettslag og frivillige lag: enkel guide og sjekkliste",
-    "notat": "Mange lag betaler små honorarer uten lønnskompetanse, og reglene er egne: skattefrie organisasjoner kan rapportere i a-meldingen med regelen «Skattefri organisasjon», og det skal betales arbeidsgiveravgift også under grensen for opplysningsplikt (skatteetaten.no). Idrettsforbundet har oppgitt at honorar fra et idrettslag er skattefritt opp til 10 000 kr per person per år (kurs fra 2018, må sjekkes mot gjeldende regler). Tore kan faget. Mulig modell: gratis guide som trekker trafikk, og senere en betalt mal eller timebasert hjelp. Svakheter: Skatteetaten og idrettskretsene gir allerede gratis veiledning, betalingsviljen i lagene er lav, tjenester når andre mennesker og krever Tores ja, og det må avklares mot Tores nye arbeidsgiver. Kilder: skatteetaten.no (skattefrie organisasjoner, a-meldingen), idrettsforbundet.no (økonomidag for idretten i Trøndelag).",
+    "notat": "Mange lag betaler små honorarer uten lønnskompetanse, og reglene er egne: skattefrie organisasjoner kan rapportere i a-meldingen med regelen «Skattefri organisasjon», og det skal betales arbeidsgiveravgift også under grensen for opplysningsplikt (skatteetaten.no). Idrettsforbundet har oppgitt at honorar fra et idrettslag er skattefritt opp til 10 000 kr per person per år (kurs fra 2018, må sjekkes mot gjeldende regler). Tore kan faget. Mulig modell: gratis guide som trekker trafikk, og senere en betalt mal eller timebasert hjelp. Svakheter: Skatteetaten og idrettskretsene gir allerede gratis veiledning, betalingsviljen i lagene er lav, tjenester når andre mennesker og krever Tores ja, og mulige bindinger må avklares. Kilder: skatteetaten.no (skattefrie organisasjoner, a-meldingen), idrettsforbundet.no (økonomidag for idretten i Trøndelag).",
     "oppdatert": "2026-12-19",
     "score": 25,
     "status": "ny"
@@ -50,7 +50,7 @@
   "is5a07x8n": {
     "kategori": "utenfor kmpris",
     "navn": "A07-kontrollark for små arbeidsgivere",
-    "notat": "Et lite verktøy eller Excel-mal som leser A07-avstemmingsrapporten og setter tallene opp mot terminoppgjøret. Tore har fagkunnskapen og et eget verktøy for dette allerede. Svakhet: regnskapssystemene gjør dette selv (Visma Periode & År henter A07 automatisk, Sticos har egen avstemming), så betalingsvilje hos små bedrifter er usikker. Må avklares at det ikke kolliderer med Tores nye arbeidsgiver. Kilder: docs.vismasoftware.no (Periode & År, lønnsavgifter 2026), support.sticos.no (avstemming av lønn og AGA), skatteetaten.no (ny versjon av avstemmingsrapport-API, 11.09.2026).",
+    "notat": "Et lite verktøy eller Excel-mal som leser A07-avstemmingsrapporten og setter tallene opp mot terminoppgjøret. Tore har fagkunnskapen og et eget verktøy for dette allerede. Svakhet: regnskapssystemene gjør dette selv (Visma Periode & År henter A07 automatisk, Sticos har egen avstemming), så betalingsvilje hos små bedrifter er usikker. Mulige bindinger må avklares. Kilder: docs.vismasoftware.no (Periode & År, lønnsavgifter 2026), support.sticos.no (avstemming av lønn og AGA), skatteetaten.no (ny versjon av avstemmingsrapport-API, 11.09.2026).",
     "oppdatert": "2026-12-19",
     "score": 30,
     "status": "ny"

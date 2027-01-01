@@ -20,7 +20,7 @@
   "t52rt1dbk": {
     "anslatt_tid": "5 min",
     "forrige": {
-      "status": "åpen"
+      "status": "venter på Tore"
     },
     "frist": "2027-01-15",
     "hva": "Si ja eller nei til forslaget om måling av klikk ut til butikkene med GoatCounter-hendelser, inkludert én setning på personvernsiden.",
@@ -31,8 +31,10 @@
     "prosjekt": "jhy3zjb0p",
     "referanse": "planpunkt 8, KmPris drift logg 20261220-utvikler-maling-klikk",
     "schema_version": 1,
-    "status": "venter på Tore",
-    "tittel": "Ja eller nei: måle klikk ut til butikkene"
+    "status": "verifisert",
+    "tittel": "Ja eller nei: måle klikk ut til butikkene",
+    "ferdig_dato": "2026-12-27",
+    "kontroll": "Tore sa ja 27.12.2026 i samtale med Claude. Beslutningen står i GitHub-sak #3. Gjennomført i kmpris PR #15, slått sammen 01.01.2027."
   },
   "ti2dmqc57": {
     "anslatt_tid": "10 min",
@@ -73,8 +75,7 @@
   "tr7fbubuj": {
     "anslatt_tid": "én melding",
     "forrige": {
-      "kilde": "proposals/pi3f0058e, proposals/piznfbyv1",
-      "status": "åpen"
+      "status": "i arbeid"
     },
     "frist": "2026-12-28",
     "hva": "Send i neste ukentlige melding til KmPris drift: (1) pause for nye sammenligninger og guider i 4–6 uker uten dokumentert søkebehov, forbedre i stedet sidene med flest visninger, og (2) utvid sjekk.py med kvalitetstester (lenker, pris/levetid/kr per km på hver skoside, canonical og metadata, forsiden uten JavaScript, duplikater).",
@@ -86,7 +87,9 @@
     "prosjekt": "jhy3zjb0p",
     "referanse": "proposals/pi3f0058e og proposals/piznfbyv1",
     "schema_version": 1,
-    "status": "i arbeid"
+    "status": "verifisert",
+    "ferdig_dato": "2026-12-28",
+    "kontroll": "Meldingen ble sendt og besvart 28.12. PR #12 i kmpris er merget. Claude kjørte verktoy/sjekk.py på main 31.12.2026: 423 sider, 0 feil. Pausen for nye sider gjelder fortsatt."
   },
   "tr9el78yj": {
     "anslatt_tid": "5 min",
@@ -108,7 +111,7 @@
   "tron72g2k": {
     "anslatt_tid": "10 min/uke",
     "forrige": {
-      "status": "åpen"
+      "status": "venter på Tore"
     },
     "frist": "",
     "hva": "Valgfritt fast oppdrag: ukentlig skologg på ca. 10 min (sko, omtrent km, slitasje, ett bilde). Si ja eller nei.",
@@ -119,7 +122,9 @@
     "prosjekt": "jhy3zjb0p",
     "referanse": "proposals/po3f61qp1",
     "schema_version": 1,
-    "status": "venter på Tore",
-    "tittel": "Ja eller nei: skologg på 10 minutter i uka"
+    "status": "verifisert",
+    "tittel": "Ja eller nei: skologg på 10 minutter i uka",
+    "ferdig_dato": "2026-12-27",
+    "kontroll": "Tore sa nei til ukentlig skologg 27.12.2026 i samtale med Claude. Beslutningen står i GitHub-sak #3. Vurderes igjen etter evalueringen 18.01."
   }
 }

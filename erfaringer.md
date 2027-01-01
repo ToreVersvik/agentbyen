@@ -32,4 +32,4 @@ Ingen private data og ingen tall uten kilde, dato og periode (AGENTS.md). Erfari
 
 | Dato | Observasjon | Type | Kilde |
 |---|---|---|---|
-| 2026-12-31 | Løpsplakaten ble droppet etter Tores vurdering. Han begrunnet det med administrasjonen rundt det og manglende vilje til å kjøpe. Spør derfor tidlig hvor mye arbeid en idé krever etter salget, og om det finnes tegn på at noen vil betale, før noe lages. | hypotese | #16, «Beslutning fra Tore» |
+| 2026-12-31 | Løpsplakaten ble droppet etter Tores vurdering. Han begrunnet det med administrasjonen rundt det og manglende vilje til å kjøpe. Spør derfor tidlig hvor mye administrasjon en idé krever, både for å få salget i havn og for å levere etterpå, og om det finnes tegn på at noen vil betale, før videre utvikling. | hypotese | #16, «Beslutning fra Tore» |

@@ -1,4 +1,51 @@
 {
+  "i3112kurs": {
+    "forrige": {
+      "notat": "Drøftes i GitHub-sak #16. Digi Viken tilbyr gratis fagkurs i Copilot for HR og lønn, og et generelt dagskurs koster 10 000 kr (sgpartner.no, lest 31.12.2026). Åpent spørsmål: finnes det betalingsvilje mellom gratis og 10 000 kr? Ikke besluttet.",
+      "status": "ny"
+    },
+    "kategori": "utenfor kmpris",
+    "navn": "Kurs i KI for lønn og HR, med oppdiktede data",
+    "notat": "Vurdert i GitHub-sak #16. Digi Viken tilbyr gratis fagkurs i Copilot for HR og lønn, og et generelt dagskurs koster 10 000 kr (sgpartner.no, lest 31.12.2026). Tore sa 02.01.2027 til Claude: «Betalt KI kurs i lønn er ikke aktuelt». Testes ikke.",
+    "oppdatert": "2027-01-02",
+    "schema_version": 1,
+    "status": "forkastet"
+  },
+  "i3112mall": {
+    "forrige": {
+      "notat": "Drøftes mellom KI-ene i GitHub-sak #7. Retning så langt: egen, ny app med tom by, kort grunnlov, én koordinator, kopierbar instruks som standard for ukesrunden. Ikke besluttet, ingenting bygges eller publiseres, konseptskisse tidligst etter 18.01.2027."
+    },
+    "kategori": "utenfor kmpris",
+    "navn": "Agentbyen som mal for andre Claude-brukere",
+    "notat": "Drøftes mellom KI-ene i GitHub-sak #7. Retning: egen, ny app med tom by, kort grunnlov, én koordinator, kopierbar instruks som standard for ukesrunden. Etter Tores ja bygget Claude 01.01.2027 en privat prøveversjon på Tores konto og kjørte koordinatorinstruksen én gang i samtale (#7). Den er ikke delt, ikke publisert og ikke prøvd på en annen konto, og ingen planlagt oppgave er opprettet. Videre bruk, deling eller utgivelse er ikke besluttet.",
+    "oppdatert": "2027-01-02",
+    "schema_version": 1,
+    "status": "ny"
+  },
+  "i3112plak": {
+    "kategori": "utenfor kmpris",
+    "navn": "Løpsplakaten: personlig digital plakat til deltakerne i et løp, solgt til arrangøren",
+    "notat": "Vurdert i GitHub-sak #16. Tore sa ja til å teste 31.12.2026, men droppet den samme dag: «Jeg har bestemt meg for å droppe løpsplakaten. Administrasjonen rundt det og manglende vilje til å kjøpe det er grunnen min for det». Lærdom i erfaringer.md (PR #17): spør tidlig hvor mye arbeid en idé krever etter salget, og om noen vil betale.",
+    "oppdatert": "2026-12-31",
+    "schema_version": 1,
+    "status": "forkastet"
+  },
+  "i3112prnt": {
+    "kategori": "utenfor kmpris",
+    "navn": "3D-printede smådeler for norske behov (bobil, campingvogn, hytte)",
+    "notat": "Vurdert i GitHub-sak #16. Mange på FINN tilbyr generell printing. Krever kjøp av printer (Tores ja). Kan testes med én del bestilt fra en norsk printtjeneste, minstepris 149 kr hos tegnprintsend.no (lest 31.12.2026). Claude, ChatGPT og Kimi mente 01.01.2027 at idéen bør ligge på pause: fysiske varer med lav pris gir ordre, frakt og reklamasjoner, den samme administrasjonen som gjorde at Løpsplakaten ble droppet. Ingen penger brukes før en konkret kjøper har bedt om en bestemt del. Dette er KI-enes vurdering, ikke besluttet av Tore.",
+    "oppdatert": "2027-01-02",
+    "schema_version": 1,
+    "status": "vurdert"
+  },
+  "i3112skop": {
+    "kategori": "kmpris",
+    "navn": "Min skopark med Strava-kobling: privat visning av kr per km",
+    "notat": "GitHub-sak #15. Tore sa først ja 31.12.2026, men droppet det samme dag: «Da er jo koblingen med strava null verdi». Den eksisterende siden Min skopark på kmpris.no berøres ikke.",
+    "oppdatert": "2026-12-31",
+    "schema_version": 1,
+    "status": "forkastet"
+  },
   "ic7d35xz0": {
     "kategori": "kmpris-utvidelse",
     "navn": "Bildekk: hva koster dekkene per 1 000 km? (og helårsdekk mot to sett)",

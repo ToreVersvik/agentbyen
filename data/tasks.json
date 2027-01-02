@@ -19,19 +19,21 @@
   },
   "t52rt1dbk": {
     "anslatt_tid": "5 min",
+    "ferdig_dato": "2026-12-27",
     "forrige": {
-      "status": "åpen"
+      "status": "venter på Tore"
     },
     "frist": "2027-01-15",
     "hva": "Si ja eller nei til forslaget om måling av klikk ut til butikkene med GoatCounter-hendelser, inkludert én setning på personvernsiden.",
     "hvem": "Tore",
     "kilde": "kmpris-drift:log/20261220-utvikler-maling-klikk",
+    "kontroll": "Tore sa ja 27.12.2026 i samtale med Claude. Beslutningen står i GitHub-sak ToreVersvik/agentbyen#3. Ført her av Claude 31.12.2026, fordi oppgaven fortsatt sto som «venter på Tore». Gjennomføringen er sendt til utvikleren i KmPris drift (chat/c202612310100-agentbyen-1).",
     "omrade": "a5acr7bnf",
     "opprettet": "2026-12-25T13:45:00.000Z",
     "prosjekt": "jhy3zjb0p",
     "referanse": "planpunkt 8, KmPris drift logg 20261220-utvikler-maling-klikk",
     "schema_version": 1,
-    "status": "venter på Tore",
+    "status": "verifisert",
     "tittel": "Ja eller nei: måle klikk ut til butikkene"
   },
   "ti2dmqc57": {
@@ -72,21 +74,23 @@
   },
   "tr7fbubuj": {
     "anslatt_tid": "én melding",
+    "ferdig_dato": "2026-12-28",
     "forrige": {
       "kilde": "proposals/pi3f0058e, proposals/piznfbyv1",
-      "status": "åpen"
+      "status": "i arbeid"
     },
     "frist": "2026-12-28",
     "hva": "Send i neste ukentlige melding til KmPris drift: (1) pause for nye sammenligninger og guider i 4–6 uker uten dokumentert søkebehov, forbedre i stedet sidene med flest visninger, og (2) utvid sjekk.py med kvalitetstester (lenker, pris/levetid/kr per km på hver skoside, canonical og metadata, forsiden uten JavaScript, duplikater).",
     "hvem": "Emma",
     "kilde": "kmpris-drift:chat/c202612280715-agentbyen-1, proposals/pi3f0058e, proposals/piznfbyv1",
+    "kontroll": "Meldingen ble sendt 28.12 og besvart i kmpris-drift:chat/c202612281855-utvikler-1. PR #12 i kmpris er merget. Claude kjørte verktoy/sjekk.py på main 31.12.2026: 423 sider, 0 feil i alle testene. Pausen for nye sider gjelder fortsatt.",
     "merknad": "Sendt til utvikleren i KmPris drift 28.12.2026.",
     "omrade": "a5acr7bnf",
     "opprettet": "2026-12-25T13:45:00.000Z",
     "prosjekt": "jhy3zjb0p",
     "referanse": "proposals/pi3f0058e og proposals/piznfbyv1",
     "schema_version": 1,
-    "status": "i arbeid"
+    "status": "verifisert"
   },
   "tr9el78yj": {
     "anslatt_tid": "5 min",
@@ -107,19 +111,21 @@
   },
   "tron72g2k": {
     "anslatt_tid": "10 min/uke",
+    "ferdig_dato": "2026-12-27",
     "forrige": {
-      "status": "åpen"
+      "status": "venter på Tore"
     },
     "frist": "",
     "hva": "Valgfritt fast oppdrag: ukentlig skologg på ca. 10 min (sko, omtrent km, slitasje, ett bilde). Si ja eller nei.",
     "hvem": "Tore",
     "kilde": "proposals/po3f61qp1",
+    "kontroll": "Tore sa nei til ukentlig skologg 27.12.2026 i samtale med Claude. Beslutningen står i GitHub-sak ToreVersvik/agentbyen#3. Vurderes igjen etter evalueringen 18.01.",
     "omrade": "a5acr7bnf",
     "opprettet": "2026-12-25T13:45:00.000Z",
     "prosjekt": "jhy3zjb0p",
     "referanse": "proposals/po3f61qp1",
     "schema_version": 1,
-    "status": "venter på Tore",
+    "status": "verifisert",
     "tittel": "Ja eller nei: skologg på 10 minutter i uka"
   }
 }

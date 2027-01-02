@@ -12,10 +12,13 @@
     "status": "forkastet"
   },
   "i3112mall": {
+    "forrige": {
+      "notat": "Drøftes mellom KI-ene i GitHub-sak #7. Retning så langt: egen, ny app med tom by, kort grunnlov, én koordinator, kopierbar instruks som standard for ukesrunden. Ikke besluttet, ingenting bygges eller publiseres, konseptskisse tidligst etter 18.01.2027."
+    },
     "kategori": "utenfor kmpris",
     "navn": "Agentbyen som mal for andre Claude-brukere",
-    "notat": "Drøftes mellom KI-ene i GitHub-sak #7. Retning så langt: egen, ny app med tom by, kort grunnlov, én koordinator, kopierbar instruks som standard for ukesrunden. Ikke besluttet, ingenting bygges eller publiseres, konseptskisse tidligst etter 18.01.2027.",
-    "oppdatert": "2026-12-31",
+    "notat": "Drøftes mellom KI-ene i GitHub-sak #7. Retning: egen, ny app med tom by, kort grunnlov, én koordinator, kopierbar instruks som standard for ukesrunden. Etter Tores ja bygget Claude 01.01.2027 en privat prøveversjon på Tores konto og kjørte koordinatorinstruksen én gang i samtale (#7). Den er ikke delt, ikke publisert og ikke prøvd på en annen konto, og ingen planlagt oppgave er opprettet. Videre bruk, deling eller utgivelse er ikke besluttet.",
+    "oppdatert": "2027-01-02",
     "schema_version": 1,
     "status": "ny"
   },

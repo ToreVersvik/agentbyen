@@ -1,11 +1,15 @@
 {
   "i3112kurs": {
+    "forrige": {
+      "notat": "Drøftes i GitHub-sak #16. Digi Viken tilbyr gratis fagkurs i Copilot for HR og lønn, og et generelt dagskurs koster 10 000 kr (sgpartner.no, lest 31.12.2026). Åpent spørsmål: finnes det betalingsvilje mellom gratis og 10 000 kr? Ikke besluttet.",
+      "status": "ny"
+    },
     "kategori": "utenfor kmpris",
     "navn": "Kurs i KI for lønn og HR, med oppdiktede data",
-    "notat": "Drøftes i GitHub-sak #16. Digi Viken tilbyr gratis fagkurs i Copilot for HR og lønn, og et generelt dagskurs koster 10 000 kr (sgpartner.no, lest 31.12.2026). Åpent spørsmål: finnes det betalingsvilje mellom gratis og 10 000 kr? Ikke besluttet.",
-    "oppdatert": "2026-12-31",
+    "notat": "Vurdert i GitHub-sak #16. Digi Viken tilbyr gratis fagkurs i Copilot for HR og lønn, og et generelt dagskurs koster 10 000 kr (sgpartner.no, lest 31.12.2026). Tore sa 02.01.2027 til Claude: «Betalt KI kurs i lønn er ikke aktuelt». Testes ikke.",
+    "oppdatert": "2027-01-02",
     "schema_version": 1,
-    "status": "ny"
+    "status": "forkastet"
   },
   "i3112mall": {
     "kategori": "utenfor kmpris",
